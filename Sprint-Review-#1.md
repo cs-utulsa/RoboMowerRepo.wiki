@@ -1,17 +1,18 @@
 # Sprint Review #1
 ## Vision: 
+Robomower will be targeted to able to print images on the grass. 
 ### Hardware: 
 * Computer
 * Raspberry Pi 3
 ### Software:
-* Code Editor: Visual Studio Code 
-* Languages: C++, C# 
-* Operating Systems: Windows 10, Raspbian 
-* Road Map: Jira
+* **Code Editor:** Visual Studio Code 
+* **Languages:** C++, C# 
+* **Operating Systems:** Windows 10, Raspbian 
+* **Road Map:** Jira
 ## Product Backlog 
 
 ## Sprint 1 Backlog: 
-
+* As a sender, I want to be able to upload images to a 
 ## Efforts and Priorities
 
 ## Team Assignments: 
