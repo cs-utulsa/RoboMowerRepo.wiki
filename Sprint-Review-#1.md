@@ -61,6 +61,13 @@ Robomower will be targeted to able to print images on the grass.
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
+### Front-End 
+### Back-End 
+### Hardware 
+### Burndown Chart 
+## Github Update (10/12/2022)
+* Created Sprint Review #1 on the Wiki 
+* Created three files for GUI, Back-End, and Hardware where all members would able to push/pull
 ## Team Assignments: 
 ### Team Members Sprint #1 Focus: 
 * Parker Williams: 
@@ -92,7 +99,6 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 * **Front-End Developers:** Aidan Schiavone 
 * **Hardware:** Ashley Jacobs
 * **Technical Writer:** Tyler Tran
-
 ## Attendance:
 * Scrum Meeting #1 (September 22): All Attended
 * Scrum Meeting #2 (September 29): All Attended
