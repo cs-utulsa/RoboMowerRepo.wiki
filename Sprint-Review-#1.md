@@ -62,12 +62,28 @@ Robomower will be targeted to able to print images on the grass.
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
 ## Team Assignments: 
+### Team Members: 
+* Parker Williams (Computer Science)
+* Tyler Tran (Computer Science)
+* Ashley Jacobs (Computer Science)
+* Xingzhou Li (Computer Science) 
+* Jeff Luong (Computer Science)
+* Aidan Schiavone (Computer Simultion and Gaming 
 ### Roles: 
-* **Product Owner:** Parker Williams (Computer Science)
-* **Scrum Master:** Tyler Tran (Computer Science)
-* **Designer:** Parker Williams, Ashley Jacobs (Computer Science)
-* **Back-End Developers:** Jeff Luong (Computer Science), Xingzhou Li (Computer Science)
-* **Front-End Developers:** Aidan Schiavone (Computer Simulation and Gaming) 
+* **Product Owner:** Parker Williams
+* **Scrum Master:** Tyler Tran
+* **Designer:** Parker Williams, Ashley Jacobs
+* **Back-End Developers:** Jeff Luong (Computer Science), Xingzhou Li
+* **Front-End Developers:** Aidan Schiavone 
 * **Hardware:** Ashley Jacobs
 * **Technical Writer:** Tyler Tran
+
+## Attendance:
+* Scrum Meeting #1 (September 22): All Attended
+* Scrum Meeting #2 (September 29): All Attended
+> *Note: Parker Williams Attended via Discord because of Sickness
+* Hardware Meeting #1 (October 4): Ashley Jacobs, Tyler Tran)
+* Scrum Meeting #3 (October 6): All Attended
+* Back-End/Front-Meeting (October 6): Jeff Luong, Parker Williams, Xingzhou Li, Aidan Schiavone
+* Hardware Meeting #2 (October 10): Ashley Jacobs, Tyler Tran
 
