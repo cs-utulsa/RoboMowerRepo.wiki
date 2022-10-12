@@ -24,7 +24,7 @@ Robomower will be targeted to able to print images on the grass.
 > * **Then:** It sends the data to the back-end and process it for the RoboMower
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
-* As a developer focusing on hardware, I want to have a plan on building the RoboMower
+* As a developer focusing on hardware, I want to have a plan on building the RoboMower *
 > * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
 > * **Then:** I want to start creating a Blueprint for the first prototype.
 > * Time Estimate: 2 hours
