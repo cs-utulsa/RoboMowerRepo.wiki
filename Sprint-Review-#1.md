@@ -62,13 +62,28 @@ Robomower will be targeted to able to print images on the grass.
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
 ## Team Assignments: 
-### Team Members: 
-* Parker Williams (Computer Science)
-* Tyler Tran (Computer Science)
-* Ashley Jacobs (Computer Science)
-* Xingzhou Li (Computer Science) 
+### Team Members Sprint #1 Focus: 
+* Parker Williams: 
+> * Created UML Diagram and the layout of the RoboMowe 
+> * Created the files on the Github for GUI, Back End, and Hardwar
+> * Worked on the presentation for Architecture Presentation 
+> * Worked on the Sprint Review #1
+* Tyler Tran: 
+> * Collaborated with Ashley Jacobs on working on the plans on building the first prototype of the RoboMower
+> * Gathered materials to use to build the Raspberry Pi
+> * Worked on the Sprint Review #1
+* Ashley Jacobs 
+> * Collaborated with Tyler Tran on working on the plans on the first RoboMower prototype
+> * Provided the Raspberry Pi 3
+> * Designed the Blueprints for the first RoboMower
+> * Created the layout of the Architecture Design of the RoboMower 
+* Xingzhou Li
+> * Collaborated with Jeff and Parker on plans on working on the Back-End of the RoboMower. 
+> * Provided resources on programming the hardware for the RoboMower
 * Jeff Luong (Computer Science)
+> * Collaborated with Xingzhou and Parker on working on the Back-End of the RoboMower
 * Aidan Schiavone (Computer Simultion and Gaming)
+> * Worked on the GUI with programming language C#
 ### Roles: 
 * **Product Owner:** Parker Williams
 * **Scrum Master:** Tyler Tran
