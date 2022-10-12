@@ -9,6 +9,7 @@ Robomower will be targeted to able to print images on the grass.
 * **Languages:** C++, C# 
 * **Operating Systems:** Windows 10, Raspbian 
 * **Road Map:** Jira
+
 ## Product Backlog 
 [(*) is the backlogs that were chosen for this sprint]
 * As a customer, I want a simple GUI to upload the image.
@@ -16,11 +17,28 @@ Robomower will be targeted to able to print images on the grass.
 > * **And:** I upload it to the GUI
 > * **Then:** It sends the data to the back-end and process it for the RoboMower
 > * Time Estimate: 5 hours 
-* * As a developer focusing on hardware, I want to have a plan on building the RoboMower
+> * Assigned: Aidan Schiavone
+* As a developer focusing on hardware, I want to have a plan on building the RoboMower
 > * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
 > * **Then:** I want to start creating a Blueprint for the first prototype.
 > * Time Estimate: 2 hours
+> * Assigned: Tyler Tran, Ashley Jacobs 
+* As a user, I want to be able to have the RoboMower print the image on the grass 
+> * **Given:** The Back-End processed the image and send it to the Mower
+> * **And:** The Mower is moving 
+> * **Then:** The Mower should print the image on the grass
+> * Time Estimate: 20 hours
+> * Assigned: Ashley Jacobs
+* As a user, I want to click a help button to give me information on how to use the GUI and the RoboMower
+> * **Given:** I need an understanding on how to use the GUI. 
+> * **And:** Information about the RoboMower itself. 
+> * **Then:** I can upload the image successfully.
+> * Time Estimate: 5 hours
+> * Assigned: Aidan Schiavone
 
+
+## Sprint 1 Goals
+Our goal for Sprint Goal 1 is to get a clear start on our focu
 ## Team Assignments: 
 ### Roles: 
 * **Product Owner:** Parker Williams
