@@ -1,4 +1,4 @@
-Welcome to the RoboMowerRepo wiki!
+# Welcome to the RoboMowerRepo wiki!
 
 [Development Team](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Development-Team#robo-mower-development-team)
 
@@ -6,5 +6,6 @@ Welcome to the RoboMowerRepo wiki!
 
 [Research Gathering ](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Research-Gathering)
 
-[Sprint Review #1 ](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Sprint-Review-%231#sprint-review-1)
+## Sprint Review
+> * [Sprint Review #1 ](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Sprint-Review-%231#sprint-review-1)
 
