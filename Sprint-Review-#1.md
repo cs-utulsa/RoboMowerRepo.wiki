@@ -4,11 +4,16 @@ Robomower will be targeted to able to print images on the grass.
 ### Hardware: 
 * Computer
 * Raspberry Pi 3
+* ShangHJ 4 Sets DC Gearbox Motor TT Motor 200RPM Tire Wheel DC 3-6V 1:48 Male Connector with 1Pc L298N Motor Drive Controller Board for Arduino Micro:bit Smart Car
+* Battery pack 
+* Adafruit TB6612 DC/Stepper Motor Driver Breakout Board 
+* Tape 
+* A plank of wood
 ### Software:
 * **Code Editor:** Visual Studio Code 
 * **Languages:** C++, C# 
-* **Operating Systems:** Windows 10, Raspbian 
-* **Road Map:** Jira
+* **Operating Systems:** Windows 10, Raspbian  
+* **Road Map Software:** Jira
 
 ## Product Backlog 
 [(*) is the backlogs that were chosen for this sprint]
