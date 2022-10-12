@@ -11,7 +11,9 @@ Robomower will be targeted to able to print images on the grass.
 * **Road Map:** Jira
 ## Product Backlog 
 * As a customer, I want to be able for my RoboMower to print an uploaded image on the grass
-> 
+> * **Given:** I uploaded an image to the GUI
+> * **And:** I want to RoboMower to process it 
+> * **Then:** I can have the RoboMower print the image on the grass
 ## Sprint 1 Backlog: 
 * As a sender, I want to be able to upload images to a 
 ## Efforts and Priorities
