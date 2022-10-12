@@ -35,10 +35,15 @@ Robomower will be targeted to able to print images on the grass.
 > * **Then:** I can upload the image successfully.
 > * Time Estimate: 5 hours
 > * Assigned: Aidan Schiavone
-
+* As a user, I want to able to have my uploaded image processed for the RoboMower
+> * **Given:** I uploaded the image to the GUI 
+> * **And:** The image was send to the Back-End side of the RoboMower via Wifi
+> * **Then:** I want the Back-End calculate/process the image
+> * Time Estimate: 20 hours 
+> * Assigned: Jeff Luong, Xingzhou Li
 
 ## Sprint 1 Goals
-Our goal for Sprint Goal 1 is to get a clear start on our focu
+Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
 ## Team Assignments: 
 ### Roles: 
 * **Product Owner:** Parker Williams
