@@ -9,6 +9,7 @@ Robomower will be targeted to able to print images on the grass.
 * Adafruit TB6612 DC/Stepper Motor Driver Breakout Board 
 * Tape 
 * A plank of wood
+* 3D Printer
 ### Software:
 * **Code Editor:** Visual Studio Code 
 * **Languages:** C++, C# 
@@ -46,6 +47,12 @@ Robomower will be targeted to able to print images on the grass.
 > * **Then:** I want the Back-End calculate/process the image
 > * Time Estimate: 20 hours 
 > * Assigned: Jeff Luong, Xingzhou Li
+* As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI
+> * **Given:** The Back-End Processed the image I uploaded
+> * **And:** The Mower is moving and printing the image onto the grass
+> * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
+> * Time Estimate: 10 hours 
+> * Assigned: Xingzhou Li, Parker Williams 
 
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
