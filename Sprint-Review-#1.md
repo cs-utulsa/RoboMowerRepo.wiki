@@ -68,12 +68,12 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 * Ashley Jacobs (Computer Science)
 * Xingzhou Li (Computer Science) 
 * Jeff Luong (Computer Science)
-* Aidan Schiavone (Computer Simultion and Gaming 
+* Aidan Schiavone (Computer Simultion and Gaming)
 ### Roles: 
 * **Product Owner:** Parker Williams
 * **Scrum Master:** Tyler Tran
 * **Designer:** Parker Williams, Ashley Jacobs
-* **Back-End Developers:** Jeff Luong (Computer Science), Xingzhou Li
+* **Back-End Developers:** Jeff Luong, Xingzhou Li
 * **Front-End Developers:** Aidan Schiavone 
 * **Hardware:** Ashley Jacobs
 * **Technical Writer:** Tyler Tran
