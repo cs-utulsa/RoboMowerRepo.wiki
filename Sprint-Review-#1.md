@@ -11,13 +11,15 @@ Robomower will be targeted to able to print images on the grass.
 * **Road Map:** Jira
 ## Product Backlog 
 [(*) is the backlogs that were chosen for this sprint]
-* As a customer, I want to be able for my RoboMower to print an uploaded image on the grass
-> * **Given:** I uploaded an image to the GUI
-> * **And:** I want to RoboMower to process it 
-> * **Then:** I can have the RoboMower print the image on the grass
+* As a customer, I want a simple GUI to upload the image.
+> * **Given:** I have an image to send
+> * **And:** I upload it to the GUI
+> * **Then:** It sends the data to the back-end and process it for the RoboMower
+> * Time Estimate: 5 hours 
 * * As a developer focusing on hardware, I want to have a plan on building the RoboMower
-> * **Given: ** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
-> * **Then: ** I want to start creating a Blueprint for the first prototype.
+> * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
+> * **Then:** I want to start creating a Blueprint for the first prototype.
+> * Time Estimate: 2 hours
 
 ## Team Assignments: 
 ### Roles: 
