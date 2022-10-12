@@ -81,7 +81,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 ## Attendance:
 * Scrum Meeting #1 (September 22): All Attended
 * Scrum Meeting #2 (September 29): All Attended
-> *Note: Parker Williams Attended via Discord because of Sickness
+> * Note: Parker Williams Attended via Discord because of Sickness
 * Hardware Meeting #1 (October 4): Ashley Jacobs, Tyler Tran)
 * Scrum Meeting #3 (October 6): All Attended
 * Back-End/Front-Meeting (October 6): Jeff Luong, Parker Williams, Xingzhou Li, Aidan Schiavone
