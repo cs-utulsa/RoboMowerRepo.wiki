@@ -10,13 +10,14 @@ Robomower will be targeted to able to print images on the grass.
 * **Operating Systems:** Windows 10, Raspbian 
 * **Road Map:** Jira
 ## Product Backlog 
+[(*) is the backlogs that were chosen for this sprint]
 * As a customer, I want to be able for my RoboMower to print an uploaded image on the grass
 > * **Given:** I uploaded an image to the GUI
 > * **And:** I want to RoboMower to process it 
 > * **Then:** I can have the RoboMower print the image on the grass
-## Sprint 1 Backlog: 
-* As a sender, I want to be able to upload images to a 
-## Efforts and Priorities
+* * As a developer focusing on hardware, I want to have a plan on building the RoboMower
+> * **Given: ** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
+> * **Then: ** I want to start creating a Blueprint for the first prototype.
 
 ## Team Assignments: 
 ### Roles: 
