@@ -53,7 +53,7 @@ Robomower will be targeted to able to print images on the grass.
 > * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
 > * Time Estimate: 10 hours 
 > * Assigned: Xingzhou Li, Parker Williams 
-
+[More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
 ## Team Assignments: 
