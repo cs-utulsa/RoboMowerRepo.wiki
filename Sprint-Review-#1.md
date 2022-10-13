@@ -72,6 +72,9 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 
 ### Front-End 
 ### Back-End 
+
+![image](https://user-images.githubusercontent.com/87620828/195517041-72ab7225-7a4e-4bb8-a53d-c0ea8c61ee64.png)
+
 ### Hardware 
 
 ![blueprintMower](https://user-images.githubusercontent.com/87620828/195516806-546c668b-45b5-4fd2-8b34-1119ff8a3396.png)
