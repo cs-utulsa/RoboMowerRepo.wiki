@@ -1,3 +1,5 @@
+
+***
 # Sprint Review #1
 ## Vision: 
 Robomower will be targeted to able to print images on the grass. 
@@ -64,6 +66,12 @@ Robomower will be targeted to able to print images on the grass.
 > * **Then:** It should detect obstacles that it needs to avoid when printing the image
 > * Time Estimate: 15 hours 
 > * Assigned: Tyler Tran, Jeff Luong
+* As a user, I want the RoboMower to move my yard
+> * **Given:** That I uploaded the image through the GUI 
+> * **And:** The Cut Algorithm was able to give the instructions 
+> * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
+> * Time Estimate: 10 hours 
+> * Assigned: Xingzhou Li
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
@@ -83,7 +91,8 @@ The main goal that we wanted to complete for sprint 1 in the hardware side was d
 ### Burndown Chart 
 ## Github Update (10/12/2022)
 * Created Sprint Review #1 on the Wiki 
-* Created three files for GUI, Back-End, and Hardware where all members would able to push/pull
+* Created three Folders for GUI, Back-End, and Hardware where all members would able to push/pull
+* Created the classes for each of the Folder in the Code section of the Github
 ## Team Assignments: 
 ### Team Members Sprint #1 Focus: 
 * Parker Williams: 
@@ -125,4 +134,3 @@ The main goal that we wanted to complete for sprint 1 in the hardware side was d
 * Scrum Meeting #3 (October 6): All Attended
 * Back-End/Front-Meeting (October 6): Jeff Luong, Parker Williams, Xingzhou Li, Aidan Schiavone
 * Hardware Meeting #2 (October 10): Ashley Jacobs, Tyler Tran
-
