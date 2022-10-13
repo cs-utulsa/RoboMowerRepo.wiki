@@ -67,6 +67,8 @@ Robomower will be targeted to able to print images on the grass.
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
+![Diagram](https://user-images.githubusercontent.com/87620828/195516638-be6e6093-979b-44fd-81cc-424e8c416f1d.jpg)
+
 ### Front-End 
 ### Back-End 
 ### Hardware 
@@ -107,7 +109,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 * **Front-End Developers:** Aidan Schiavone 
 * **Hardware:** Ashley Jacobs, Xingzhou Li 
 * **Technical Writer:** Tyler Tran, Jeff Luong
-## Attendance:
+## Attendance For Sprint 1:
 * Scrum Meeting #1 (September 22): All Attended
 * Scrum Meeting #2 (September 29): All Attended
 > * Note: Parker Williams Attended via Discord because of Sickness
