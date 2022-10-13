@@ -20,53 +20,53 @@ Robomower will be targeted to be able to print images on the grass.
 
 ## Product Backlog 
 [(*) is the backlogs that were chosen for this sprint]
-* As a customer, I want a simple GUI to upload the image. * 
+* As a customer, I want a simple GUI to upload the image. (High Priority) * 
 > * **Given:** I have an image to send
 > * **And:** I upload it to the GUI
 > * **Then:** It sends the data to the back-end and processes it for the RoboMower
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
-* As a developer focusing on hardware, I want to have a plan for building the RoboMower *
+* As a developer focusing on hardware, I want to have a plan for building the RoboMower (High Priority) *
 > * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
 > * **Then:** I want to start creating a Blueprint for the prototype.
 > * Time Estimate: 2 hours
 > * Assigned: Xingzhou Li, Ashley Jacobs 
-* As a user, I want to be able to have the RoboMower print the image on the grass 
+* As a user, I want to be able to have the RoboMower print the image on the grass (Medium Priority) 
 > * **Given:** The Back-End processed the image and sent it to the Mower
 > * **And:** The Mower is moving 
 > * **Then:** The Mower should print the image on the grass
 > * Time Estimate: 20 hours
 > * Assigned: Ashley Jacobs
-* As a user, I want to click a help button to give me information on how to use the GUI and the RoboMower
+* As a user, I want to click a help button to give me information on how to use the GUI and the RoboMower (Small Priority)
 > * **Given:** I need an understanding of how to use the GUI. 
 > * **And:** Information about the RoboMower itself. 
 > * **Then:** I can upload the image successfully.
 > * Time Estimate: 5 hours
 > * Assigned: Aidan Schiavone
-* As a user, I want to be able to have my uploaded image processed for the RoboMower
+* As a user, I want to be able to have my uploaded image processed for the RoboMower (High Priority) 
 > * **Given:** I uploaded the image to the GUI 
 > * **And:** The image was sent to the Back-End side of the RoboMower via Wifi
 > * **Then:** I want the Back-End to calculate/process the image
 > * Time Estimate: 20 hours 
 > * Assigned: Jeff Luong, Tyler Tran
-* As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI
+* As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI (Medium Priority) 
 > * **Given:** The Back-End Processed the image I uploaded
 > * **And:** The Mower is moving and printing the image onto the grass
 > * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
 > * Time Estimate: 10 hours 
 > * Assigned: Tyler Tran, Parker Williams 
-* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started * 
+* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started (High Priority) * 
 > * **Given:** The instructions on how the RoboMower works on TU 
 > * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
 > * Time Estimate: 2 hours 
 > * Assigned: Tyler Tran, Parker Williams, Aidan Schiavone, Jeff Luong
-* As a user, I need to RoboMower to detect obstacles so it does not accidentally run over something
+* As a user, I need to RoboMower to detect obstacles so it does not accidentally run over something (Small Priority) 
 > * **Given:** The RoboMower has the length and width of the fence
 > * **And:**  The RoboMower is moving and printing the image
 > * **Then:** It should detect obstacles that it needs to avoid when printing the image
 > * Time Estimate: 15 hours 
 > * Assigned: Tyler Tran, Jeff Luong
-* As a user, I want the RoboMower to move my yard
+* As a user, I want the RoboMower to move (High Priority) 
 > * **Given:** I uploaded the image through the GUI 
 > * **And:** The Cut Algorithm was able to give the instructions 
 > * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
