@@ -77,6 +77,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 
 ### Hardware 
 The main goal that we wanted to complete for sprint 1 in the hardware side was designing the blueprint for the RoboMower and the materials that we would need. The first objective of completing was the decision of wanted to go with either a RaspberryPi or a Arduino. Tyler Tran met with an Electrical Engineer and advised to go with the RaspberryPi 3, given that it gives the option of Wifi and Bluetooth and the programming language would be in C++, the programming language that we decided for the Back-End section of the RoboMower Project. After that, Ashley Jacobs and Tyler Tran met and worked on creating the plans and blueprints for the first prototype of the RoboMower. Below is the final blueprints for the RoboMower. 
+
 ![blueprintMower](https://user-images.githubusercontent.com/87620828/195516806-546c668b-45b5-4fd2-8b34-1119ff8a3396.png)
 
 ### Burndown Chart 
