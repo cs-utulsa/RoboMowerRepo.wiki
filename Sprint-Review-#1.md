@@ -28,7 +28,7 @@ Robomower will be targeted to able to print images on the grass.
 > * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
 > * **Then:** I want to start creating a Blueprint for the first prototype.
 > * Time Estimate: 2 hours
-> * Assigned: Tyler Tran, Ashley Jacobs 
+> * Assigned: Xingzhou Li, Ashley Jacobs 
 * As a user, I want to be able to have the RoboMower print the image on the grass 
 > * **Given:** The Back-End processed the image and send it to the Mower
 > * **And:** The Mower is moving 
@@ -46,18 +46,24 @@ Robomower will be targeted to able to print images on the grass.
 > * **And:** The image was send to the Back-End side of the RoboMower via Wifi
 > * **Then:** I want the Back-End calculate/process the image
 > * Time Estimate: 20 hours 
-> * Assigned: Jeff Luong, Xingzhou Li
+> * Assigned: Jeff Luong, Tyler Tran
 * As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI
 > * **Given:** The Back-End Processed the image I uploaded
 > * **And:** The Mower is moving and printing the image onto the grass
 > * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
 > * Time Estimate: 10 hours 
-> * Assigned: Xingzhou Li, Parker Williams 
+> * Assigned: Tyler Tran, Parker Williams 
 * As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started
 > * **Given:** The instructions of how the RoboMower works at TU
 > * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
 > * Time Estimate: 2 hours 
-> * Assigned, Xingzhou Li, Parker Williams, Aidan Schiavone, Jeff Luong
+> * Assigned: Tyler Tran, Parker Williams, Aidan Schiavone, Jeff Luong
+> As a user, I need to RoboMower to detect obstacles 
+> * **Given:** The RoboMower has the length and width of the fence
+> * **And:**  The RoboMower is moving and printing the image
+> * **Then:** It should detect obstacles that it needs to avoid when printing the image
+> * Time Estimate: 15 hours 
+> * Assigned: Tyler Tran, Jeff Luong
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
@@ -95,10 +101,10 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 * **Product Owner:** Parker Williams
 * **Scrum Master:** Tyler Tran
 * **Designer:** Parker Williams, Ashley Jacobs
-* **Back-End Developers:** Jeff Luong, Xingzhou Li
+* **Back-End Developers:** Jeff Luong, Tyler Tran 
 * **Front-End Developers:** Aidan Schiavone 
-* **Hardware:** Ashley Jacobs
-* **Technical Writer:** Tyler Tran
+* **Hardware:** Ashley Jacobs, Xingzhou Li 
+* **Technical Writer:** Tyler Tran, Jeff Luong
 ## Attendance:
 * Scrum Meeting #1 (September 22): All Attended
 * Scrum Meeting #2 (September 29): All Attended
