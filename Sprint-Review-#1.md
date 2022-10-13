@@ -89,6 +89,9 @@ The main goal we wanted to complete for sprint #1 on the hardware side was desig
 ![blueprintMower](https://user-images.githubusercontent.com/87620828/195516806-546c668b-45b5-4fd2-8b34-1119ff8a3396.png)
 
 ### Burndown Chart 
+
+![image](https://user-images.githubusercontent.com/87620828/195524786-7ddefa6a-f003-47dc-86f3-c2ed59259d7f.png)
+
 ## Github Update (10/12/2022)
 * Created Sprint Review #1 on the Wiki 
 * Created three Folders for GUI, Back-End, and Hardware where all members would able to push/pull
