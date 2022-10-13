@@ -80,7 +80,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan for our RoboMower.
 
 ### Front-End 
 ### Back-End 
-The main goal for this team was to start composing the architecture of how are RoboMower project would work. 
+The main goal for this team was to start composing the architecture of how are RoboMower project would work. Each team member that was assigned to Back-End Team was given a specific topic to research to help while also researching how the RoboMower at TU works via Parker Williams.
 ![image](https://user-images.githubusercontent.com/87620828/195517041-72ab7225-7a4e-4bb8-a53d-c0ea8c61ee64.png)
 
 ### Hardware 
