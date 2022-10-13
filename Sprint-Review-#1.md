@@ -2,11 +2,11 @@
 ***
 # Sprint Review #1
 ## Vision: 
-Robomower will be targeted to able to print images on the grass. 
+Robomower will be targeted to be able to print images on the grass. 
 ### Hardware: 
 * Computer
 * Raspberry Pi 3
-* ShangHJ 4 Sets DC Gearbox Motor TT Motor 200RPM Tire Wheel DC 3-6V 1:48 Male Connector with 1Pc L298N Motor Drive Controller Board for Arduino Micro:bit Smart Car
+* ShangHJ 4 Sets DC Gearbox Motor TT Motor 200RPM Tire Wheel DC 3-6V 1:48 Male Connector with 1Pc L298N Motor Drive Controller Board for Arduino Micro: bit Smart Car
 * Battery pack 
 * Adafruit TB6612 DC/Stepper Motor Driver Breakout Board 
 * Tape 
@@ -23,12 +23,12 @@ Robomower will be targeted to able to print images on the grass.
 * As a customer, I want a simple GUI to upload the image.
 > * **Given:** I have an image to send
 > * **And:** I upload it to the GUI
-> * **Then:** It sends the data to the back-end and process it for the RoboMower
+> * **Then:** It sends the data to the back-end and processes it for the RoboMower
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
-* As a developer focusing on hardware, I want to have a plan on building the RoboMower *
+* As a developer focusing on hardware, I want to have a plan for building the RoboMower *
 > * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
-> * **Then:** I want to start creating a Blueprint for the first prototype.
+> * **Then:** I want to start creating a Blueprint for the prototype.
 > * Time Estimate: 2 hours
 > * Assigned: Xingzhou Li, Ashley Jacobs 
 * As a user, I want to be able to have the RoboMower print the image on the grass 
@@ -38,15 +38,15 @@ Robomower will be targeted to able to print images on the grass.
 > * Time Estimate: 20 hours
 > * Assigned: Ashley Jacobs
 * As a user, I want to click a help button to give me information on how to use the GUI and the RoboMower
-> * **Given:** I need an understanding on how to use the GUI. 
+> * **Given:** I need an understanding of how to use the GUI. 
 > * **And:** Information about the RoboMower itself. 
 > * **Then:** I can upload the image successfully.
 > * Time Estimate: 5 hours
 > * Assigned: Aidan Schiavone
-* As a user, I want to able to have my uploaded image processed for the RoboMower
+* As a user, I want to be able to have my uploaded image processed for the RoboMower
 > * **Given:** I uploaded the image to the GUI 
-> * **And:** The image was send to the Back-End side of the RoboMower via Wifi
-> * **Then:** I want the Back-End calculate/process the image
+> * **And:** The image was sent to the Back-End side of the RoboMower via Wifi
+> * **Then:** I want the Back-End to calculate/process the image
 > * Time Estimate: 20 hours 
 > * Assigned: Jeff Luong, Tyler Tran
 * As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI
@@ -56,25 +56,25 @@ Robomower will be targeted to able to print images on the grass.
 > * Time Estimate: 10 hours 
 > * Assigned: Tyler Tran, Parker Williams 
 * As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started
-> * **Given:** The instructions of how the RoboMower works at TU
+> * **Given:** The instructions on how the RoboMower works on TU
 > * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
 > * Time Estimate: 2 hours 
 > * Assigned: Tyler Tran, Parker Williams, Aidan Schiavone, Jeff Luong
-> As a user, I need to RoboMower to detect obstacles 
+* As a user, I need to RoboMower to detect obstacles so it does not accidentally run over something
 > * **Given:** The RoboMower has the length and width of the fence
 > * **And:**  The RoboMower is moving and printing the image
 > * **Then:** It should detect obstacles that it needs to avoid when printing the image
 > * Time Estimate: 15 hours 
 > * Assigned: Tyler Tran, Jeff Luong
 * As a user, I want the RoboMower to move my yard
-> * **Given:** That I uploaded the image through the GUI 
+> * **Given:** I uploaded the image through the GUI 
 > * **And:** The Cut Algorithm was able to give the instructions 
 > * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
 > * Time Estimate: 10 hours 
 > * Assigned: Xingzhou Li
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
-Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
+Our goal for Sprint Goal 1 is to get a clear start and a plan for our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
 
 ![Diagram](https://user-images.githubusercontent.com/87620828/195516638-be6e6093-979b-44fd-81cc-424e8c416f1d.jpg)
 
@@ -84,7 +84,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 ![image](https://user-images.githubusercontent.com/87620828/195517041-72ab7225-7a4e-4bb8-a53d-c0ea8c61ee64.png)
 
 ### Hardware 
-The main goal that we wanted to complete for sprint 1 in the hardware side was designing the blueprint for the RoboMower and the materials that we would need. The first objective of completing was the decision of wanted to go with either a RaspberryPi or a Arduino. Tyler Tran met with an Electrical Engineer and advised to go with the RaspberryPi 3, given that it gives the option of Wifi and Bluetooth and the programming language would be in C++, the programming language that we decided for the Back-End section of the RoboMower Project. After that, Ashley Jacobs and Tyler Tran met and worked on creating the plans and blueprints for the first prototype of the RoboMower. Below is the final blueprints for the RoboMower. 
+The main goal we wanted to complete for sprint #1 on the hardware side was designing the blueprint for the RoboMower and the materials would need. The first objective of completing was the decision of wanted to go with either a RaspberryPi or an Arduino. Tyler Tran met with an Electrical Engineer and advised to go with the RaspberryPi 3, given that it gives the option of Wifi and Bluetooth and the programming language would be in C++, the programming language that we decided on for the Back-End section of the RoboMower Project. After that, Ashley Jacobs and Tyler Tran met and worked on creating the plans and blueprints for the prototype of the RoboMower. Below are the final blueprints for the RoboMower. 
 
 ![blueprintMower](https://user-images.githubusercontent.com/87620828/195516806-546c668b-45b5-4fd2-8b34-1119ff8a3396.png)
 
@@ -92,30 +92,30 @@ The main goal that we wanted to complete for sprint 1 in the hardware side was d
 ## Github Update (10/12/2022)
 * Created Sprint Review #1 on the Wiki 
 * Created three Folders for GUI, Back-End, and Hardware where all members would able to push/pull
-* Created the classes for each of the Folder in the Code section of the Github
+* Created the classes for each of the Folder in the Code section of the GitHub
 ## Team Assignments: 
 ### Team Members Sprint #1 Focus: 
 * Parker Williams: 
 > * Created UML Diagram and the layout of the RoboMowe 
-> * Created the files on the Github for GUI, Back End, and Hardwar
+> * Created the files on GitHub for GUI, Back End, and Hardwar
 > * Worked on the presentation for Architecture Presentation 
-> * Worked on the Sprint Review #1
+> * Worked on Sprint Review #1
 * Tyler Tran: 
-> * Collaborated with Ashley Jacobs on working on the plans on building the first prototype of the RoboMower
+> * Collaborated with Ashley Jacobs on working on the plans for building the prototype of the RoboMower
 > * Gathered materials to use to build the Raspberry Pi
-> * Worked on the Sprint Review #1
+> * Worked on Sprint Review #1
 > * Created the classes for the Back-End and Hardware for the RoboMower Project
 * Ashley Jacobs 
-> * Collaborated with Tyler Tran on working on the plans on the first RoboMower prototype
+> * Collaborated with Tyler Tran on working on the plans for the first RoboMower prototype
 > * Provided the Raspberry Pi 3
 > * Designed the Blueprints for the first RoboMower
 > * Created the layout of the Architecture Design of the RoboMower 
 * Xingzhou Li
-> * Collaborated with Jeff and Parker on plans on working on the Back-End of the RoboMower. 
-> * Provided resources on programming the hardware for the RoboMower
+> * Collaborated with Jeff and Parker on plans for the Back-End of the RoboMower. 
+> * Provided resources on programming the hardware part for the RoboMower
 * Jeff Luong (Computer Science)
 > * Collaborated with Xingzhou and Parker on working on the Back-End of the RoboMower
-> * Worked on the Sprint Review #1
+> * Worked on Sprint Review #1
 * Aidan Schiavone (Computer Simultion and Gaming)
 > * Worked on the GUI with programming language C#
 ### Roles: 
