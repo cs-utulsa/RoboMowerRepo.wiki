@@ -79,7 +79,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
 > * Time Estimate: 10 hours 
 > * Assigned: Xingzhou Li
-* As a user, I want a GUI that gives an example of how my image would look on the field.
+* As a user, I want a GUI that gives an example of how my image would look on the field. * 
 > * **Given:** I uploaded the image to the GUI 
 > * **Then:** It should be able to give an example for me to know how it would look on the field. 
 > * Time Estimate: 4 hours
