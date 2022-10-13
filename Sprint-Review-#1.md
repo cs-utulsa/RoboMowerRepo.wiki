@@ -67,11 +67,15 @@ Robomower will be targeted to able to print images on the grass.
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
 Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
+
 ![Diagram](https://user-images.githubusercontent.com/87620828/195516638-be6e6093-979b-44fd-81cc-424e8c416f1d.jpg)
 
 ### Front-End 
 ### Back-End 
 ### Hardware 
+
+![blueprintMower](https://user-images.githubusercontent.com/87620828/195516806-546c668b-45b5-4fd2-8b34-1119ff8a3396.png)
+
 ### Burndown Chart 
 ## Github Update (10/12/2022)
 * Created Sprint Review #1 on the Wiki 
