@@ -32,7 +32,7 @@ Robomower will be targeted to be able to print images on the grass.
 > * Time Estimate: 2 hours
 > * Assigned: Xingzhou Li, Ashley Jacobs 
 * As a user, I want to be able to have the RoboMower print the image on the grass 
-> * **Given:** The Back-End processed the image and send it to the Mower
+> * **Given:** The Back-End processed the image and sent it to the Mower
 > * **And:** The Mower is moving 
 > * **Then:** The Mower should print the image on the grass
 > * Time Estimate: 20 hours
@@ -80,11 +80,11 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan for our RoboMower.
 
 ### Front-End 
 ### Back-End 
-
+The main goal for this team was to start composing the architecture of how are RoboMower project would work. 
 ![image](https://user-images.githubusercontent.com/87620828/195517041-72ab7225-7a4e-4bb8-a53d-c0ea8c61ee64.png)
 
 ### Hardware 
-The main goal we wanted to complete for sprint #1 on the hardware side was designing the blueprint for the RoboMower and the materials would need. The first objective of completing was the decision of wanted to go with either a RaspberryPi or an Arduino. Tyler Tran met with an Electrical Engineer and advised to go with the RaspberryPi 3, given that it gives the option of Wifi and Bluetooth and the programming language would be in C++, the programming language that we decided on for the Back-End section of the RoboMower Project. After that, Ashley Jacobs and Tyler Tran met and worked on creating the plans and blueprints for the prototype of the RoboMower. Below are the final blueprints for the RoboMower. 
+The main goal we wanted to complete for sprint #1 on the hardware side was designing the blueprint for the RoboMower and the materials we would need. The first objective of completing was the decision to go with either a RaspberryPi or an Arduino. Tyler Tran met with an Electrical Engineer and advised to go with the RaspberryPi 3, given that it gives the option of Wifi and Bluetooth and the programming language would be in C++, the programming language that we decided on for the Back-End section of the RoboMower Project. After that, Ashley Jacobs and Tyler Tran met and worked on creating the plans and blueprints for the prototype of the RoboMower. Below are the final blueprints for the RoboMower. Lastly, Tyler Tran met with Professor Riley and was able for him to ask Dr. Hutchins for two boxes that composed of car parts for RaspberryPi for last summer's BootCamp. 
 
 ![blueprintMower](https://user-images.githubusercontent.com/87620828/195516806-546c668b-45b5-4fd2-8b34-1119ff8a3396.png)
 
