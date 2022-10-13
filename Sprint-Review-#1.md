@@ -20,7 +20,7 @@ Robomower will be targeted to be able to print images on the grass.
 
 ## Product Backlog 
 [(*) is the backlogs that were chosen for this sprint]
-* As a customer, I want a simple GUI to upload the image.
+* As a customer, I want a simple GUI to upload the image. * 
 > * **Given:** I have an image to send
 > * **And:** I upload it to the GUI
 > * **Then:** It sends the data to the back-end and processes it for the RoboMower
@@ -55,8 +55,8 @@ Robomower will be targeted to be able to print images on the grass.
 > * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
 > * Time Estimate: 10 hours 
 > * Assigned: Tyler Tran, Parker Williams 
-* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started
-> * **Given:** The instructions on how the RoboMower works on TU
+* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started * 
+> * **Given:** The instructions on how the RoboMower works on TU 
 > * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
 > * Time Estimate: 2 hours 
 > * Assigned: Tyler Tran, Parker Williams, Aidan Schiavone, Jeff Luong
