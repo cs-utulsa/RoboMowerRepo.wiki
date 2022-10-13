@@ -85,6 +85,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 > * Collaborated with Ashley Jacobs on working on the plans on building the first prototype of the RoboMower
 > * Gathered materials to use to build the Raspberry Pi
 > * Worked on the Sprint Review #1
+> * Created the classes for the Back-End and Hardware for the RoboMower Project
 * Ashley Jacobs 
 > * Collaborated with Tyler Tran on working on the plans on the first RoboMower prototype
 > * Provided the Raspberry Pi 3
@@ -95,6 +96,7 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan on our RoboMower. 
 > * Provided resources on programming the hardware for the RoboMower
 * Jeff Luong (Computer Science)
 > * Collaborated with Xingzhou and Parker on working on the Back-End of the RoboMower
+> * Worked on the Sprint Review #1
 * Aidan Schiavone (Computer Simultion and Gaming)
 > * Worked on the GUI with programming language C#
 ### Roles: 
