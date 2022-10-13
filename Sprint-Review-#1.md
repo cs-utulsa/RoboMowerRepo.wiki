@@ -74,6 +74,14 @@ Robomower will be targeted to be able to print images on the grass.
 > * Assigned: Xingzhou Li
 [More backlog will be added to future Sprint Review]
 ## Sprint 1 Goals
+* Create UML Diagram for RoboMower
+* Create blueprints for RoboMower Prototype 
+* Discuss which OS to use for the RoboMower and compile a list of parts to build the Prototype
+* Implement the GUI 
+* Create the classes for Hardware and Back-End 
+* Complete Sprint Review #1 and update the GitHub
+* Research on how the RoboMower work that is provided via Parker Williams
+
 Our goal for Sprint Goal 1 is to get a clear start and a plan for our RoboMower. The main focus for this sprint was to have a design architecture on how our RoboMower would work between Front-End, Back-End, and Hardware. 
 
 ![Diagram](https://user-images.githubusercontent.com/87620828/195516638-be6e6093-979b-44fd-81cc-424e8c416f1d.jpg)
