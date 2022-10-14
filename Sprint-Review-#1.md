@@ -115,6 +115,7 @@ The main goal we wanted to complete for sprint #1 on the hardware side was desig
 ### Burndown Chart 
 
 ![image](https://user-images.githubusercontent.com/87620828/195524786-7ddefa6a-f003-47dc-86f3-c2ed59259d7f.png)
+
 [This is the first Burndown Chart. Will be better for Sprint 2]
 
 ## Github Update (10/12/2022)
