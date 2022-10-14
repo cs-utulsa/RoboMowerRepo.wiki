@@ -145,6 +145,7 @@ The main goal we wanted to complete for sprint #1 on the hardware side was desig
 > * Worked on Sprint Review #1
 * Aidan Schiavone (Computer Simultion and Gaming)
 > * Worked on the GUI with programming language C#
+
 ### Roles: 
 * **Product Owner:** Parker Williams
 * **Scrum Master:** Tyler Tran
