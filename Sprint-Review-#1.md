@@ -100,6 +100,8 @@ Our goal for Sprint Goal 1 is to get a clear start and a plan for our RoboMower.
 ![Diagram](https://user-images.githubusercontent.com/87620828/195516638-be6e6093-979b-44fd-81cc-424e8c416f1d.jpg)
 
 ### Front-End 
+The main goal for this team was to start implementing the GUI. To start, we first researched the best programming language to create the GUI to sync with the Back-End. Given that Aidan Schiavone was the most experienced with the programming language C#. The GUI just takes user input either in the form of file input or by them selecting a preset template already provided by the application. Once it has an image selected, it shows it in the preview box and when the user hits "run mower", it converts the image to grayscale so it can be sent to the hub controller. We were able to finish this right before the end of Sprint #1.
+
 ### Back-End 
 The main goal for this team was to start composing the architecture of how are RoboMower project would work. Each team member that was assigned to Back-End Team was given a specific topic to research to help while also researching how the RoboMower at TU works via Parker Williams.
 ![image](https://user-images.githubusercontent.com/87620828/195517041-72ab7225-7a4e-4bb8-a53d-c0ea8c61ee64.png)
