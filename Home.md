@@ -8,4 +8,5 @@
 
 ## Sprint Review
 > * [Sprint Review #1 ](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Sprint-Review-%231#sprint-review-1)
+> * [Sprint Review #2 ](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Sprint-Review-%232)
 
