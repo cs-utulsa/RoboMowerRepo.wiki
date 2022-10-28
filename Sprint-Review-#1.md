@@ -165,5 +165,5 @@ The main goal we wanted to complete for sprint #1 on the hardware side was desig
 * Back-End/Front-Meeting (October 6): Jeff Luong, Parker Williams, Xingzhou Li, Aidan Schiavone
 * Hardware Meeting #2 (October 10): Ashley Jacobs, Tyler Tran
 
-## Presenation: 
+## Presenation
 https://docs.google.com/presentation/d/1Vr2exDUwsgukhi2T7h-EZFzt_DVJlm3wXlkYIggePFM/edit
