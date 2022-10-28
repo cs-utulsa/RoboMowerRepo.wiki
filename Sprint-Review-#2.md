@@ -28,3 +28,10 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 ## Sprint 2 Goals
 
+### Front-End 
+
+### Back-End 
+
+### Hardware 
+
+### Burndown Chart 
