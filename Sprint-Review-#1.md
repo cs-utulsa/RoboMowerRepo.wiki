@@ -142,7 +142,7 @@ The main goal we wanted to complete for sprint #1 on the hardware side was desig
 * Xingzhou Li
 > * Collaborated with Jeff and Parker on plans for the Back-End of the RoboMower. 
 > * Provided resources on programming the hardware part for the RoboMower
-* Jeff Luong (Computer Science)
+* Jeff Luong
 > * Collaborated with Xingzhou and Parker on working on the Back-End of the RoboMower
 > * Worked on Sprint Review #1
 * Aidan Schiavone (Computer Simultion and Gaming)
