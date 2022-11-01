@@ -2,7 +2,7 @@
 # Sprint Review #2
 ## Vision: 
 
-We are creating a prototype robotic mower that will be able to cut patterns and designs into a rectangular lawn. The prototype should function similarly to the Echo TM-2000 mowers that the university already uses. Our goal is to create a GUI that presents two options to the user:
+We are creating a prototype robotic mower that will be able to cut patterns and designs onto a rectangular lawn. The prototype should function similarly to the Echo TM-2000 mowers that the university already uses. Our goal is to create a GUI that presents two options to the user:
 
 1. Choose a predesigned template to cut into the grass (Checkered, Stripes, etc.)
 2. Upload a (simple) image/design to be cut
@@ -25,13 +25,82 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 * **Road Map Software:** Jira
 
 ## Product Backlog
+[(*) is the backlogs that were chosen for this sprint]
+* As a customer, I want a simple GUI to upload the image. (High Priority) * 
+> * **Given:** I have an image to send
+> * **And:** I upload it to the GUI
+> * **Then:** It sends the data to the back-end and processes it for the RoboMower
+> * Time Estimate: 5 hours 
+> * Assigned: Aidan Schiavone
+* As a developer focusing on hardware, I want to have a plan for building the RoboMower (High Priority) *
+> * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
+> * **Then:** I want to start creating a Blueprint for the prototype.
+> * Time Estimate: 2 hours
+> * Assigned: Xingzhou Li, Ashley Jacobs 
+* As a user, I want to be able to have the RoboMower print the image on the grass (Medium Priority) 
+> * **Given:** The Back-End processed the image and sent it to the Mower
+> * **And:** The Mower is moving 
+> * **Then:** The Mower should print the image on the grass
+> * Time Estimate: 20 hours
+> * Assigned: Ashley Jacobs
+* As a user, I want to click a help button to give me information on how to use the GUI and the RoboMower (Small Priority)
+> * **Given:** I need an understanding of how to use the GUI. 
+> * **And:** Information about the RoboMower itself. 
+> * **Then:** I can upload the image successfully.
+> * Time Estimate: 5 hours
+> * Assigned: Aidan Schiavone
+* As a user, I want to be able to have my uploaded image processed for the RoboMower (High Priority) 
+> * **Given:** I uploaded the image to the GUI 
+> * **And:** The image was sent to the Back-End side of the RoboMower via Wifi
+> * **Then:** I want the Back-End to calculate/process the image
+> * Time Estimate: 20 hours 
+> * Assigned: Jeff Luong, Tyler Tran
+* As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI (Medium Priority) 
+> * **Given:** The Back-End Processed the image I uploaded
+> * **And:** The Mower is moving and printing the image onto the grass
+> * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
+> * Time Estimate: 10 hours 
+> * Assigned: Tyler Tran, Parker Williams 
+* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started (High Priority) * 
+> * **Given:** The instructions on how the RoboMower works on TU 
+> * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
+> * Time Estimate: 2 hours 
+> * Assigned: Tyler Tran, Parker Williams, Aidan Schiavone, Jeff Luong
+* As a user, I need to RoboMower to detect obstacles so it does not accidentally run over something (Small Priority) 
+> * **Given:** The RoboMower has the length and width of the fence
+> * **And:**  The RoboMower is moving and printing the image
+> * **Then:** It should detect obstacles that it needs to avoid when printing the image
+> * Time Estimate: 15 hours 
+> * Assigned: Tyler Tran, Jeff Luong
+* As a user, I want the RoboMower to move (High Priority) 
+> * **Given:** I uploaded the image through the GUI 
+> * **And:** The Cut Algorithm was able to give the instructions 
+> * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
+> * Time Estimate: 10 hours 
+> * Assigned: Xingzhou Li
+* As a user, I want a GUI that gives an example of how my image would look on the field. * 
+> * **Given:** I uploaded the image to the GUI 
+> * **Then:** It should be able to give an example for me to know how it would look on the field. 
+> * Time Estimate: 4 hours
+> * Assigned: Aidan Schiavone
 
+[More backlog will be added to future Sprint Review]
 ## Sprint 2 Goals
+* Send an image file from GUI to backend
+* Receive an image file from GUI to backend
+* Process an image file into an array
+* Construct an algorithm to read an array to determine where to cut the lawn
+* Complete the construction and implementation of the physical 
+
+Our goal for Sprint Goal 2 is to create a one directional communication line from the GUI to our RoboMower. The main focus for this sprint was to have the Hub be able to accept an image file from the GUI and process it for an algorithm to instruct how our RoboMower will cut the lawn.
 
 ### Front-End 
+The main goal for this team was was to be able to generate an image file and send it to the Hub for processing. Here, the user is able to select an existing sample image for the RoboMower to cut or upload an image of their liking to the Hub. Once the user inputs an image, the image is then converted to monochrome and sent to the Hub.
 
 ### Back-End 
+The main goal for this team was to receive a file from the GUI and process the image into an array. The image that is sent to the HUB is in a .jpg format and is then converted to a .png and then to an array. Once an array of 0's and 1's resembling the color values in the image file is created, it is then written down onto a .txt file. Once the .txt file is create, the algorithm will read the array and determine how to instruct the RoboMower to cut the lawn.
 
 ### Hardware 
+the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow.
 
 ### Burndown Chart 
