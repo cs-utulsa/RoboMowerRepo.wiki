@@ -125,8 +125,8 @@ The main goal we wanted to complete for sprint #1 on the hardware side was desig
 ## Team Assignments: 
 ### Team Members Sprint #1 Focus: 
 * Parker Williams: 
-> * Created UML Diagram and the layout of the RoboMowe 
-> * Created the files on GitHub for GUI, Back End, and Hardwar
+> * Created UML Diagram and the layout of the RoboMower
+> * Created the files on GitHub for GUI, Back End, and Hardware
 > * Worked on the presentation for Architecture Presentation 
 > * Worked on Sprint Review #1
 * Tyler Tran: 
