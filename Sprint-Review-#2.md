@@ -86,7 +86,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 * As a user, I want to be able to upload and use both JPG & PNG picture format for the RoboMower. (Medium Priority) 
 > * **Given:** I uploaded either a JPG or PNG image to the GUI 
 > * **Then:** It should be able to run without any errors given back.
-> * Time Estimate: 4 hours
+> * Time Estimate: 2 hours
 > * Assigned: Aidan Schiavone & Jeff Luong
 
 [More backlog will be added to future Sprint Review]
