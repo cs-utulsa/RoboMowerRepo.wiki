@@ -109,6 +109,8 @@ The main goal for this team was to receive a file from the GUI and process the i
 the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow.
 
 ### Burndown Chart 
+![image](https://user-images.githubusercontent.com/87620828/199617393-5ba29244-4920-4978-b5bd-bd95c14e1ec4.png)
+
 
 ## Github Update (11/1/2022)
 * Added GUI Folder, Hub Folder, and Hardware Folder into the code section in the GitHub
