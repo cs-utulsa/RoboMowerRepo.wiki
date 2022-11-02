@@ -111,7 +111,9 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 ### Burndown Chart 
 
 ## Github Update (11/1/2022)
-* 
+* Added GUI Folder, Hub Folder, and Hardware Folder into the code section in the GitHub
+* Created an documented Sprint Review #2 
+* Issued and closed issues that needed to be completed before the end of Sprint 2
 
 ## Team Assignments: 
 ### Team Members Sprint #2 Focus: 
