@@ -83,6 +83,11 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should be able to give an example for me to know how it would look on the field. 
 > * Time Estimate: 4 hours
 > * Assigned: Aidan Schiavone
+* As a user, I want to be able to upload and use both JPG & PNG picture format for the RoboMower. (Medium Priority) 
+> * **Given:** I uploaded either a JPG or PNG image to the GUI 
+> * **Then:** It should be able to run without any errors given back.
+> * Time Estimate: 4 hours
+> * Assigned: Aidan Schiavone & Jeff Luong
 
 [More backlog will be added to future Sprint Review]
 ## Sprint 2 Goals
@@ -104,3 +109,41 @@ The main goal for this team was to receive a file from the GUI and process the i
 the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow.
 
 ### Burndown Chart 
+
+## Github Update (11/1/2022)
+* 
+
+## Team Assignments: 
+### Team Members Sprint #2 Focus: 
+* Parker Williams: 
+> * 
+* Tyler Tran: 
+> * Collaborated with Parker and Jeff on the Back-End
+> * Created a cutting algorithm to process an array to instruct the RoboMower
+* Ashley Jacobs 
+> * Finished collecting parts for the RoboMower
+> * Finished crafting the RoboMower and got it operational
+* Xingzhou Li
+> * Collaborated with Ashley to get the RoboMower operational
+> * Focused on driving instructions to allow the mower to be operational
+* Jeff Luong
+> * Collaborated with Parker and Tyler on the Back-End
+> * Created programs to receive an image and generate a binary array for the cutting algorithm
+* Aidan Schiavone (Computer Simultion and Gaming)
+> * Worked on the GUI to produce a JPG monochrome image file
+> * Worked on sending the produced image to the Hub
+
+### Roles: 
+* **Product Owner:** Parker Williams
+* **Scrum Master:** Tyler Tran
+* **Designer:** Parker Williams, Ashley Jacobs
+* **Back-End Developers:** Jeff Luong, Tyler Tran
+* **Front-End Developers:** Aidan Schiavone 
+* **Hardware:** Ashley Jacobs, Xingzhou Li 
+* **Technical Writer:** Tyler Tran, Jeff Luong
+
+## Attendance For Sprint 2:
+* Scrum Meeting #1 (October 20): All Attended
+* Back-End/Front-Meeting (October 21): Jeff Luong, Parker Williams, Aidan Schiavone
+* Scrum Meeting #2 (October 27): All Attended
+* Scrum Meeting #3 (November 1): Jeff Luong, Ashley Jacobs, Tyler Tran, Xingzhou Li, Aidan Schiavone
