@@ -116,7 +116,9 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 ## Team Assignments: 
 ### Team Members Sprint #2 Focus: 
 * Parker Williams: 
-> * 
+> * Created the files on GitHub for GUI, Back End, and Hardware
+> * Collaborated with Tyler on creating the cutting algorithm
+> * Collaborated with Jeff on how the RoboMower will define a workable area
 * Tyler Tran: 
 > * Collaborated with Parker and Jeff on the Back-End
 > * Created a cutting algorithm to process an array to instruct the RoboMower
