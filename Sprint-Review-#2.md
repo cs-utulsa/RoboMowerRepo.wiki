@@ -131,10 +131,12 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 ### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/199834070-fcc1be9c-7201-46f0-a156-c4a6dbbf066d.png)
 
-For our minimum viable product, our objective was to present a robot car, also known as prototype #1, that was able to complete the following movements: Foward, Backward, Left, Right, and Brake. For the Front-End Side, our objective is to create an actual working GUI that can accept images and have basic button functions, and turn images into black-and-white. Finally, for the Back-End side, we want our program to be able to turn a png into a 2D array of binary and have a class that goes through the 2D array. This would turn the blades on or off depending on the binary number. Above is our first prototype that was build and programmed by Hardware Team (Ashley Jacobs and Xingzhou Li)
+For our minimum viable product, our objective was to present a robot car, also known as prototype #1, that was able to complete the following movements: Foward, Backward, Left, Right, and Brake. For the Front-End Side, our objective is to create an actual working GUI that can accept images and have basic button functions, and turn images into black-and-white. Finally, for the Back-End side, we want our program to be able to turn a png into a 2D array of binary and have a class that goes through the 2D array. This would turn the blades on or off depending on the binary number. Above is our first prototype that was built and programmed by Hardware Team (Ashley Jacobs and Xingzhou Li)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/199834166-58f7743e-91e7-4e56-823e-8f01908f1bd9.png)
+
+Also, look at Sprint Backlog for more description. The three issues that were not completed was move to Sprint 3 given that Midterm played a part in not being able to complete all the issues by the end of Sprint 2.
 
 ## Github Update (11/1/2022)
 * Added GUI Folder, Hub Folder, and Hardware Folder into the code section in the GitHub
