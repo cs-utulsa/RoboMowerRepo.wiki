@@ -16,7 +16,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 * Battery pack 
 * Adafruit TB6612 DC/Stepper Motor Driver Breakout Board 
 * Tape 
-* A plank of wood
+* A Chassell
 * 3D Printer
 ### Software:
 * **Code Editor:** Visual Studio Code 
@@ -78,12 +78,12 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
 > * Time Estimate: 10 hours 
 > * Assigned: Xingzhou Li
-* As a user, I want a GUI that gives an example of how my image would look on the field. * 
+* As a user, I want a GUI that shows how my image would look on the field. * 
 > * **Given:** I uploaded the image to the GUI 
 > * **Then:** It should be able to give an example for me to know how it would look on the field. 
 > * Time Estimate: 4 hours
 > * Assigned: Aidan Schiavone
-* As a user, I want to be able to upload and use both JPG & PNG picture format for the RoboMower. (Medium Priority) 
+* As a user, I want to be able to upload and use both JPG & PNG picture formats for the RoboMower. (Medium Priority) 
 > * **Given:** I uploaded either a JPG or PNG image to the GUI 
 > * **Then:** It should be able to run without any errors given back.
 > * Time Estimate: 2 hours
@@ -91,19 +91,19 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 [More backlog will be added to future Sprint Review]
 ## Sprint 2 Goals
-* Send an image file from GUI to backend
-* Receive an image file from GUI to backend
+* Send an image file from GUI to the backend
+* Receive an image file from GUI to the backend
 * Process an image file into an array
 * Construct an algorithm to read an array to determine where to cut the lawn
 * Complete the construction and implementation of the physical 
 
-Our goal for Sprint Goal 2 is to create a one directional communication line from the GUI to our RoboMower. The main focus for this sprint was to have the Hub be able to accept an image file from the GUI and process it for an algorithm to instruct how our RoboMower will cut the lawn.
+Our goal for Sprint Goal 2 is to create a one-directional communication line from the GUI to our RoboMower. The main focus for this sprint was to have the Hub be able to accept an image file from the GUI and process it for an algorithm to instruct how our RoboMower will cut the lawn.
 
 ### Front-End 
-The main goal for this team was was to be able to generate an image file and send it to the Hub for processing. Here, the user is able to select an existing sample image for the RoboMower to cut or upload an image of their liking to the Hub. Once the user inputs an image, the image is then converted to monochrome and sent to the Hub.
+This team's main goal was to generate an image file and send it to the Hub for processing. Here, the user is able to select an existing sample image for the RoboMower to cut or upload an image of their liking to the Hub. Once the user inputs an image, the image is then converted to monochrome and sent to the Hub.
 
 ### Back-End 
-The main goal for this team was to receive a file from the GUI and process the image into an array. The image that is sent to the HUB is in a .jpg format and is then converted to a .png and then to an array. Once an array of 0's and 1's resembling the color values in the image file is created, it is then written down onto a .txt file. Once the .txt file is create, the algorithm will read the array and determine how to instruct the RoboMower to cut the lawn.
+The main goal for this team was to receive a file from the GUI and process the image into an array. The image that is sent to the HUB is in a .jpg format and is then converted to a .png and then to an array. Once an array of 0's and 1's resembling the color values in the image file is created, it is then written down onto a .txt file. Once the .txt file is created, the algorithm will read the array and determine how to instruct the RoboMower to cut the lawn.
 
 ### Hardware 
 the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow.
@@ -114,7 +114,7 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 
 ## Github Update (11/1/2022)
 * Added GUI Folder, Hub Folder, and Hardware Folder into the code section in the GitHub
-* Created an documented Sprint Review #2 
+* Created a documented Sprint Review #2 
 * Issued and closed issues that needed to be completed before the end of Sprint 2
 
 ## Team Assignments: 
