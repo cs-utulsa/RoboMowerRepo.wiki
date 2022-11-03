@@ -109,14 +109,25 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 Our goal for Sprint Goal 2 is to create a one-directional communication line from the GUI to our RoboMower. The main focus for this sprint was to have the Hub be able to accept an image file from the GUI and process it for an algorithm to instruct how our RoboMower will cut the lawn.
 
+### Sprint Backlog
+https://github.com/orgs/cs-utulsa/projects/6
+
 ### Front-End 
 This team's main goal was to generate an image file and send it to the Hub for processing. Here, the user is able to select an existing sample image for the RoboMower to cut or upload an image of their liking to the Hub. Once the user inputs an image, the image is then converted to monochrome and sent to the Hub.
+
+![image](https://user-images.githubusercontent.com/87620828/199833836-2ae865fb-abc8-4417-b8f2-fadb1b2c355d.png)
 
 ### Back-End 
 The main goal for this team was to receive a file from the GUI and process the image into an array. The idea that is sent to the HUB is in a .jpg format and is then converted to a .png and then to an array. Once an array of 0's and 1's resembling the color values in the image file is created, it is then written down onto a .txt file. Once the .txt file is created, the algorithm will read the array and determine how to instruct the RoboMower to cut the lawn.
 
+![image](https://user-images.githubusercontent.com/87620828/199833769-055d1cc2-9194-4cbe-be33-465cb51f7477.png)
+
+
 ### Hardware 
-the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow.
+the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow with a simple UI just to test our movement for our robot.
+
+![image](https://user-images.githubusercontent.com/87620828/199833662-1042c024-b635-4ae9-85f0-1c3c4bd5d746.png)
+
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/199617393-5ba29244-4920-4978-b5bd-bd95c14e1ec4.png)
