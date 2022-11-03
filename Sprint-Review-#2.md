@@ -20,9 +20,8 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 * 3D Printer
 ### Software:
 * **Code Editor:** Visual Studio Code 
-* **Languages:** Python, C, C++, C#
+* **Languages:** Python, C, C#
 * **Operating Systems:** Windows 10, Raspbian  
-* **Road Map Software:** Jira
 
 ## Product Backlog
 [(*) is the backlogs that were chosen for this sprint]
@@ -88,6 +87,17 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should be able to run without any errors given back.
 > * Time Estimate: 2 hours
 > * Assigned: Aidan Schiavone & Jeff Luong
+> As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers
+> * **Given:** An image that the user uploaded 
+> * **Then:** It should be able to process it and turn it into a double array of binary numbers
+> * Time Estimate: 3 hours
+> * Assigned: Jeff Luong 
+> As a user, I need to get the progress that shows what is printed on the lawn 
+> * **Given:** I was able to upload the image to the GUI
+> * **And:** The hub was able to process the image and able to send it to the mower
+> * **Then:** Then the GUI should be able to show a progress report on what is printed on the lawn
+> * Time Estimate: 5 hours 
+> * Assigned: Tyler Tran, Aidan Schiavone, Parker Williams
 
 [More backlog will be added to future Sprint Review]
 ## Sprint 2 Goals
@@ -103,7 +113,7 @@ Our goal for Sprint Goal 2 is to create a one-directional communication line fro
 This team's main goal was to generate an image file and send it to the Hub for processing. Here, the user is able to select an existing sample image for the RoboMower to cut or upload an image of their liking to the Hub. Once the user inputs an image, the image is then converted to monochrome and sent to the Hub.
 
 ### Back-End 
-The main goal for this team was to receive a file from the GUI and process the image into an array. The image that is sent to the HUB is in a .jpg format and is then converted to a .png and then to an array. Once an array of 0's and 1's resembling the color values in the image file is created, it is then written down onto a .txt file. Once the .txt file is created, the algorithm will read the array and determine how to instruct the RoboMower to cut the lawn.
+The main goal for this team was to receive a file from the GUI and process the image into an array. The idea that is sent to the HUB is in a .jpg format and is then converted to a .png and then to an array. Once an array of 0's and 1's resembling the color values in the image file is created, it is then written down onto a .txt file. Once the .txt file is created, the algorithm will read the array and determine how to instruct the RoboMower to cut the lawn.
 
 ### Hardware 
 the goal of the hardware team was to finish the construction of the RoboMower and implement simple driving instructions for the RoboMower to follow.
@@ -116,6 +126,9 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 * Added GUI Folder, Hub Folder, and Hardware Folder into the code section in the GitHub
 * Created a documented Sprint Review #2 
 * Issued and closed issues that needed to be completed before the end of Sprint 2
+* Created a Milestone for Sprint 3 
+* Close issues after finishing the things we wanted to complete by the end of sprint 2
+
 
 ## Team Assignments: 
 ### Team Members Sprint #2 Focus: 
