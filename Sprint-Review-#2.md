@@ -128,10 +128,11 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 
 ![image](https://user-images.githubusercontent.com/87620828/199833662-1042c024-b635-4ae9-85f0-1c3c4bd5d746.png)
 
+### Demo 
+![image](https://user-images.githubusercontent.com/87620828/199834070-fcc1be9c-7201-46f0-a156-c4a6dbbf066d.png)
 
 ### Burndown Chart 
-![image](https://user-images.githubusercontent.com/87620828/199617393-5ba29244-4920-4978-b5bd-bd95c14e1ec4.png)
-
+![image](https://user-images.githubusercontent.com/87620828/199834166-58f7743e-91e7-4e56-823e-8f01908f1bd9.png)
 
 ## Github Update (11/1/2022)
 * Added GUI Folder, Hub Folder, and Hardware Folder into the code section in the GitHub
