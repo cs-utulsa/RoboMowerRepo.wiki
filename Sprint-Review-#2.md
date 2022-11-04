@@ -95,9 +95,15 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 * As a user, I need to get the progress that shows what is printed on the lawn 
 > * **Given:** I was able to upload the image to the GUI
 > * **And:** The hub was able to process the image and able to send it to the mower
-> * **Then:** Then the GUI should be able to show a progress report on what is printed on the lawn
+> * **Then:** The GUI should be able to show a progress report on what is printed on the lawn
 > * Time Estimate: 5 hours 
 > * Assigned: Tyler Tran, Aidan Schiavone, Parker Williams
+* As a user, I need to be able for my Mower to detect the fence before hitting it
+> * **Given:** The width and the length of the yard
+> * **And:** There is a fence surrounding the yard
+> * **Then:** It should detect the fence before turning 
+> * Time Estimate: 4 hours 
+> * Assigned: Ashley Jacobs, Xingzhou Li
 
 [More backlog will be added to future Sprint Review]
 ## Sprint 2 Goals
