@@ -92,7 +92,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should be able to process it and turn it into a double array of binary numbers
 > * Time Estimate: 3 hours
 > * Assigned: Jeff Luong 
-> As a user, I need to get the progress that shows what is printed on the lawn 
+* As a user, I need to get the progress that shows what is printed on the lawn 
 > * **Given:** I was able to upload the image to the GUI
 > * **And:** The hub was able to process the image and able to send it to the mower
 > * **Then:** Then the GUI should be able to show a progress report on what is printed on the lawn
