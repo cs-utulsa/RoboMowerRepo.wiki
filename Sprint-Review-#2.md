@@ -86,7 +86,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Given:** I uploaded either a JPG or PNG image to the GUI 
 > * **Then:** It should be able to run without any errors given back.
 > * Time Estimate: 2 hours
-> * Assigned: Aidan Schiavone & Jeff Luong
+> Assigned: Aidan Schiavone & Jeff Luong
 > As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers *
 > * **Given:** An image that the user uploaded 
 > * **Then:** It should be able to process it and turn it into a double array of binary numbers
