@@ -60,7 +60,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
 > * Time Estimate: 10 hours 
 > * Assigned: Tyler Tran, Parker Williams 
-* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started (High Priority) * 
+* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started (High Priority)  
 > * **Given:** The instructions on how the RoboMower works on TU 
 > * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
 > * Time Estimate: 2 hours 
@@ -71,23 +71,23 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should detect obstacles that it needs to avoid when printing the image
 > * Time Estimate: 15 hours 
 > * Assigned: Tyler Tran, Jeff Luong
-* As a user, I want the RoboMower to move (High Priority) 
+* As a user, I want the RoboMower to move (High Priority) *
 > * **Given:** I uploaded the image through the GUI 
 > * **And:** The Cut Algorithm was able to give the instructions 
 > * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
 > * Time Estimate: 10 hours 
 > * Assigned: Xingzhou Li
-* As a user, I want a GUI that shows how my image would look on the field. * 
+* As a user, I want a GUI that shows how my image would look on the field. 
 > * **Given:** I uploaded the image to the GUI 
 > * **Then:** It should be able to give an example for me to know how it would look on the field. 
 > * Time Estimate: 4 hours
 > * Assigned: Aidan Schiavone
-* As a user, I want to be able to upload and use both JPG & PNG picture formats for the RoboMower. (Medium Priority) 
+* As a user, I want to be able to upload and use both JPG & PNG picture formats for the RoboMower. (Medium Priority) *
 > * **Given:** I uploaded either a JPG or PNG image to the GUI 
 > * **Then:** It should be able to run without any errors given back.
 > * Time Estimate: 2 hours
 > * Assigned: Aidan Schiavone & Jeff Luong
-> As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers
+> As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers *
 > * **Given:** An image that the user uploaded 
 > * **Then:** It should be able to process it and turn it into a double array of binary numbers
 > * Time Estimate: 3 hours
