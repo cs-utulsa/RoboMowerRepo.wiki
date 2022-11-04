@@ -118,6 +118,7 @@ Our goal for Sprint Goal 2 is to create a one-directional communication line fro
 ### Sprint Backlog
 https://github.com/orgs/cs-utulsa/projects/6
 
+
 ### Front-End 
 This team's main goal was to generate an image file and send it to the Hub for processing. Here, the user is able to select an existing sample image for the RoboMower to cut or upload an image of their liking to the Hub. Once the user inputs an image, the image is then converted to monochrome and sent to the Hub.
 
@@ -150,6 +151,9 @@ Also, look at Sprint Backlog for more description. The three issues that were no
 * Issued and closed issues that needed to be completed before the end of Sprint 2
 * Created a Milestone for Sprint 3 
 * Close issues after finishing the things we wanted to complete by the end of sprint 2
+
+### Presentation
+https://docs.google.com/presentation/d/1uH7mv3nGGGzKf8q3JcPsDhhher6_zrwWeUkICUUunnU/edit
 
 
 ## Team Assignments: 
