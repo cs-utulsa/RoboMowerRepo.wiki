@@ -140,6 +140,9 @@ the goal of the hardware team was to finish the construction of the RoboMower an
 
 For our minimum viable product, our objective was to present a robot car, also known as prototype #1, that was able to complete the following movements: Foward, Backward, Left, Right, and Brake. For the Front-End Side, our objective is to create an actual working GUI that can accept images and have basic button functions, and turn images into black-and-white. Finally, for the Back-End side, we want our program to be able to turn a png into a 2D array of binary and have a class that goes through the 2D array. This would turn the blades on or off depending on the binary number. Above is our first prototype that was built and programmed by Hardware Team (Ashley Jacobs and Xingzhou Li)
 
+### MVP Presentation
+https://docs.google.com/presentation/d/1uH7mv3nGGGzKf8q3JcPsDhhher6_zrwWeUkICUUunnU/edit
+
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/199834166-58f7743e-91e7-4e56-823e-8f01908f1bd9.png)
 
@@ -151,10 +154,6 @@ Also, look at Sprint Backlog for more description. The three issues that were no
 * Issued and closed issues that needed to be completed before the end of Sprint 2
 * Created a Milestone for Sprint 3 
 * Close issues after finishing the things we wanted to complete by the end of sprint 2
-
-### Presentation
-https://docs.google.com/presentation/d/1uH7mv3nGGGzKf8q3JcPsDhhher6_zrwWeUkICUUunnU/edit
-
 
 ## Team Assignments: 
 ### Team Members Sprint #2 Focus: 
