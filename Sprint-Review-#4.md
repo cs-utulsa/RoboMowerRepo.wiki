@@ -1,0 +1,142 @@
+***
+# Sprint Review #4
+## Vision: 
+
+We are creating a prototype robotic mower that will be able to cut patterns and designs onto a rectangular lawn. The prototype should function similarly to the Echo TM-2000 mowers that the university already uses. Our goal is to create a GUI that presents two options to the user:
+
+1. Choose a predesigned template to cut into the grass (Checkered, Stripes, etc.)
+2. Upload a (simple) image/design to be cut
+
+After choosing the pattern, the mower will execute an algorithm to cut the grass. This should allow the user to have a simple interface while the mower sends back its progress and feedback as it completes the design.
+
+### Hardware: 
+* Computer
+* Raspberry Pi 
+* Battery Pack 
+* Adafruit TB6612 DC/Stepper Motor Driver Breakout Board 
+* Tape 
+* Chassell 
+* 3D Printer 
+### Software:
+* **Code Editor:** Visual Studio Code
+* **Languages:** Python, C, C# 
+* **Operating System:** Windows 11, Raspbian 
+
+## Product Backlog
+[(*) is the backlogs that were chosen for this sprint]
+* As a customer, I want a simple GUI to upload the image. (High Priority) * 
+> * **Given:** I have an image to send
+> * **And:** I upload it to the GUI
+> * **Then:** It sends the data to the back-end and processes it for the RoboMower
+> * Time Estimate: 5 hours 
+> * Assigned: Aidan Schiavone
+* As a developer focusing on hardware, I want to have a plan for building the RoboMower (High Priority) *
+> * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
+> * **Then:** I want to start creating a Blueprint for the prototype.
+> * Time Estimate: 2 hours
+> * Assigned: Xingzhou Li, Ashley Jacobs 
+* As a user, I want to be able to have the RoboMower print the image on the grass (Medium Priority) 
+> * **Given:** The Back-End processed the image and sent it to the Mower
+> * **And:** The Mower is moving 
+> * **Then:** The Mower should print the image on the grass
+> * Time Estimate: 20 hours
+> * Assigned: Ashley Jacobs
+* As a user, I want to click a help button to give me information on how to use the GUI and the RoboMower (Small Priority)
+> * **Given:** I need an understanding of how to use the GUI. 
+> * **And:** Information about the RoboMower itself. 
+> * **Then:** I can upload the image successfully.
+> * Time Estimate: 5 hours
+> * Assigned: Aidan Schiavone
+* As a user, I want to be able to have my uploaded image processed for the RoboMower (High Priority) 
+> * **Given:** I uploaded the image to the GUI 
+> * **And:** The image was sent to the Back-End side of the RoboMower via Wifi
+> * **Then:** I want the Back-End to calculate/process the image
+> * Time Estimate: 20 hours 
+> * Assigned: Jeff Luong, Tyler Tran
+* As a user, I should be able to get a time estimation of how long it would take the RoboMower to print the image and display it on the GUI (Medium Priority) 
+> * **Given:** The Back-End Processed the image I uploaded
+> * **And:** The Mower is moving and printing the image onto the grass
+> * **Then:** I should get an estimation of how long it would take the mower to finish mowing the image 
+> * Time Estimate: 10 hours 
+> * Assigned: Tyler Tran, Parker Williams 
+* As a Developer, I need to create a UML Diagram of both the Back-End and Front-End of the RoboMower to get started (High Priority)  
+> * **Given:** The instructions on how the RoboMower works on TU 
+> * **Then:** I should be able to identify the classes that I need to create for both the Back-End and the Front-End
+> * Time Estimate: 2 hours 
+> * Assigned: Tyler Tran, Parker Williams, Aidan Schiavone, Jeff Luong
+* As a user, I need to RoboMower to detect obstacles so it does not accidentally run over something (Small Priority) 
+> * **Given:** The RoboMower has the length and width of the fence
+> * **And:**  The RoboMower is moving and printing the image
+> * **Then:** It should detect obstacles that it needs to avoid when printing the image
+> * Time Estimate: 15 hours 
+> * Assigned: Tyler Tran, Jeff Luong
+* As a user, I want the RoboMower to move (High Priority) *
+> * **Given:** I uploaded the image through the GUI 
+> * **And:** The Cut Algorithm was able to give the instructions 
+> * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
+> * Time Estimate: 10 hours 
+> * Assigned: Xingzhou Li
+* As a user, I want a GUI that shows how my image would look on the field. 
+> * **Given:** I uploaded the image to the GUI 
+> * **Then:** It should be able to give an example for me to know how it would look on the field. 
+> * Time Estimate: 4 hours
+> * Assigned: Aidan Schiavone
+* As a user, I want to be able to upload and use both JPG & PNG picture formats for the RoboMower. (Medium Priority) *
+> * **Given:** I uploaded either a JPG or PNG image to the GUI 
+> * **Then:** It should be able to run without any errors given back.
+> * Time Estimate: 2 hours
+> Assigned: Aidan Schiavone & Jeff Luong
+> As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers *
+> * **Given:** An image that the user uploaded 
+> * **Then:** It should be able to process it and turn it into a double array of binary numbers
+> * Time Estimate: 3 hours
+> * Assigned: Jeff Luong 
+* As a user, I need to get the progress that shows what is printed on the lawn 
+> * **Given:** I was able to upload the image to the GUI
+> * **And:** The hub was able to process the image and able to send it to the mower
+> * **Then:** The GUI should be able to show a progress report on what is printed on the lawn
+> * Time Estimate: 5 hours 
+> * Assigned: Tyler Tran, Aidan Schiavone, Parker Williams
+* As a user, I need to be able for my Mower to detect the fence before hitting it
+> * **Given:** The width and the length of the yard
+> * **And:** There is a fence surrounding the yard
+> * **Then:** It should detect the fence before turning 
+> * Time Estimate: 4 hours 
+> * Assigned: Ashley Jacobs, Xingzhou Li
+
+## Sprint 4 Goals
+* 
+
+### Sprint Backlog 
+
+### Front-End 
+
+### Back-End 
+The main goal for this team was to receive
+
+### Hardware 
+
+### Minimum Viable Product (MVP) 
+
+## GitHub Update (1/19/2023) 
+
+## Team Assignments: 
+### Team Members Sprint #4 Focus:
+
+### Roles: 
+* **Product Owner:** Parker Williams
+* **Scrum Master:** Tyler Tran
+* **Designer:** Parker Williams, Ashley Jacobs
+* **Back-End Developers:** Jeff Luong, Tyler Tran
+* **Front-End Developers:** Aidan Schiavone 
+* **Hardware:** Ashley Jacobs, Xingzhou Li 
+* **Technical Writer:** Tyler Tran, Jeff Luong
+
+## Attendance For Sprint 4: 
+* Scrum Meeting #1 (January 12): All Attended 
+* Scrum Meeting #2 (January 19): All Attended 
+* Scrum Meeting #3 (January 24):
+
+
+
+
