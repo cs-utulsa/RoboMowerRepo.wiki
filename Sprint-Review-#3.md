@@ -11,12 +11,19 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 ### Hardware: 
 * Computer
-* Raspberry Pi 
-* Battery Pack 
-* Adafruit TB6612 DC/Stepper Motor Driver Breakout Board 
-* Tape 
-* Chassell 
-* 3D Printer 
+* Raspberry Pi 3
+* 2 DC Motors 
+* Chassis 
+* 2 Wheels connected to 
+* Front Wheel 
+* Battery Pack for Motors 
+* DC Motor Controller 
+* Battery Pack for Raspberry Pi 
+* Blue Light Pack 
+* DC Motors to Stepping Motor 
+* DC Motor controllers to stepping motor controller 
+* Omni Wheels 
+
 ### Software:
 * **Code Editor:** Visual Studio Code
 * **Languages:** Python, C, C# 
@@ -24,13 +31,13 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 ## Product Backlog
 [(*) is the backlogs that were chosen for this sprint]
-* As a customer, I want a simple GUI to upload the image. (High Priority) * 
+* As a customer, I want a simple GUI to upload the image. (High Priority)
 > * **Given:** I have an image to send
 > * **And:** I upload it to the GUI
 > * **Then:** It sends the data to the back-end and processes it for the RoboMower
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
-* As a developer focusing on hardware, I want to have a plan for building the RoboMower (High Priority) *
+* As a developer focusing on hardware, I want to have a plan for building the RoboMower (High Priority) 
 > * **Given:** I have gotten the tools for the RoboMower and decided on going with a RaspberryPi 3
 > * **Then:** I want to start creating a Blueprint for the prototype.
 > * Time Estimate: 2 hours
@@ -70,7 +77,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should detect obstacles that it needs to avoid when printing the image
 > * Time Estimate: 15 hours 
 > * Assigned: Tyler Tran, Jeff Luong
-* As a user, I want the RoboMower to move (High Priority) *
+* As a user, I want the RoboMower to move (High Priority) 
 > * **Given:** I uploaded the image through the GUI 
 > * **And:** The Cut Algorithm was able to give the instructions 
 > * **Then:** The RoboMower should be able to calculate the yard and move by the instructions the Back-End provided 
