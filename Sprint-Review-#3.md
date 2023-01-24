@@ -143,7 +143,7 @@ The main goal for this team was to implement the new approach
 ## Attendance For Sprint 4: 
 * Scrum Meeting #1 (January 12): All Attended 
 * Scrum Meeting #2 (January 19): All Attended 
-* Scrum Meeting #3 (January 24):
+* Scrum Meeting #3 (January 24): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran
 
 
 
