@@ -110,6 +110,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should detect the fence before turning 
 > * Time Estimate: 4 hours 
 > * Assigned: Ashley Jacobs, Xingzhou Li
+* As a user, 
 
 ## Sprint 4 Goals
 * 
