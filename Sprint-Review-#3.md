@@ -1,8 +1,8 @@
 ***
-# Sprint Review #4
+# Sprint Review #3
 ## Vision: 
 
-We are creating a prototype robotic mower that will be able to cut patterns and designs onto a rectangular lawn. The prototype should function similarly to the Echo TM-2000 mowers that the university already uses. Our goal is to create a GUI that presents two options to the user:
+We are creating a prototype robotic mower that will be able to cut patterns and designs onto a rectangular lawn. The prototype should function similarly to the Echo TM-2000 mowers that the university already uses. Our original goal is to create a GUI that presents two options to the user:
 
 1. Choose a predesigned template to cut into the grass (Checkered, Stripes, etc.)
 2. Upload a (simple) image/design to be cut
@@ -112,7 +112,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 ### Front-End 
 
 ### Back-End 
-The main goal for this team was to receive
+The main goal for this team was to implement the new approach
 
 ### Hardware 
 
@@ -130,7 +130,7 @@ The main goal for this team was to receive
 * **Back-End Developers:** Jeff Luong, Tyler Tran
 * **Front-End Developers:** Aidan Schiavone 
 * **Hardware:** Ashley Jacobs, Xingzhou Li 
-* **Technical Writer:** Tyler Tran, Jeff Luong
+* **Technical Writer:** Tyler Tran
 
 ## Attendance For Sprint 4: 
 * Scrum Meeting #1 (January 12): All Attended 
