@@ -155,8 +155,8 @@ After getting ideas from the feedbacks from the open house, there is a lot thing
 > * Compiled a list of parts for next update to prototype for Sprint 5
 > * Researched on CNC Approach and the parts that are needed for the project 
 * Xingzhou Li
-> * Collaborated with Jeff and Parker on plans for the Back-End of the RoboMower. 
-> * Provided resources on programming the hardware part for the RoboMower
+> * Research on the CNC Approach 
+> * Assisted Ashley Jacobs with compiling the part list for Sprint 5
 * Jeff Luong
 > * Mainly worked on the Triangulation Approach for the Back-End Developmen
 > * Worked on Sprint Review Presentation
