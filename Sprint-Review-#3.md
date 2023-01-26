@@ -113,14 +113,23 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 * As a user, 
 
 ## Sprint 4 Goals
-* 
+
+After getting ideas from the feedbacks from the open house, there is a lot things that needed to be changed to our Robo Mower. Things that we decided on changing was our Hub, a redesign update on our website to make it easier to look at for the users, and modifying our prototype with new parts. Given that our old approach was not efficient enough, we needed a new plan 
+
+* Start implementing a new approach for our Back-End 
+* Compile a list of parts to build prototype 3 for Sprint 5
+* Update and add more features to the website 
+* Complete Sprint Review #3 and update the GitHub with new issues 
+* Research CNC Approach to see if it is efficient 
+* Discuss our approach with the Department Chair of the Physics and Professor Burris in the Art Department 
 
 ### Sprint Backlog 
 
 ### Front-End 
 
 ### Back-End 
-The main goal for this team was to implement the new approach
+The main goal
+
 
 ### Hardware 
 
