@@ -110,7 +110,12 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should detect the fence before turning 
 > * Time Estimate: 4 hours 
 > * Assigned: Ashley Jacobs, Xingzhou Li
-* As a user, 
+* As a user, I wanted an update that my image was process by the GUI * 
+> * **Given:** The image that the user was to be processed
+> * **And:** The GUI that can process the image 
+> * **Then:** Should update the user that the image was processed
+> * Time Estimate: 5 hours 
+> * Assigned: Aidan Schiavone
 
 ## Sprint 4 Goals
 
