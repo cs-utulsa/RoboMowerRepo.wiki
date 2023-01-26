@@ -143,7 +143,7 @@ https://docs.google.com/presentation/d/12lOCmM8ZzRz9Gl1M8zo3Vx5_1RoL78NZ5DmLOyEz
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/214765293-ba0ff5f9-f529-40b3-9378-0f8a643f4b09.png)
 
-## Github Update (1/25/2022)
+## Github Update (1/25/2023)
 * Merged updated GUI Folder and PyGame Folder (Triangulation Approach)
 * Created a documented Sprint Review #3 
 * Issued and closed issues that needed to be completed before the end of Sprint 4
