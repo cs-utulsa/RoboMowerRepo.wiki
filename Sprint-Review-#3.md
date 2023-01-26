@@ -127,17 +127,28 @@ After getting ideas from the feedbacks from the open house, there is a lot thing
 
 ### Front-End 
 #### Minimum Viable Product (MVP) 
+![image](https://user-images.githubusercontent.com/87620828/214764942-cd065d36-5387-44a3-8b46-9e2cc3518687.png)
 
 ### Back-End 
+
 #### Minimum Viable Product (MVP) 
+![image](https://user-images.githubusercontent.com/87620828/214765055-1533aed7-d743-4824-91c9-3038d66f5bfc.png)
 
 ### Hardware 
-#### Minimum Viable Product (MVP) 
+This main goal was to research on what parts that were needed to be able to adapt to our new approach for printing the image.
 
+### MVP Presentation
+https://docs.google.com/presentation/d/12lOCmM8ZzRz9Gl1M8zo3Vx5_1RoL78NZ5DmLOyEzgaU/edit?usp=sharing
 
+### Burndown Chart 
+![image](https://user-images.githubusercontent.com/87620828/214765293-ba0ff5f9-f529-40b3-9378-0f8a643f4b09.png)
 
-
-## GitHub Update (1/19/2023) 
+## Github Update (1/25/2022)
+* Merged updated GUI Folder and PyGame Folder (Triangulation Approach)
+* Created a documented Sprint Review #3 
+* Issued and closed issues that needed to be completed before the end of Sprint 4
+* Created a Milestone for Sprint 4
+* Close issues after finishing the things we wanted to complete by the end of sprint 4
 
 ## Team Assignments: 
 ### Team Members Sprint #4 Focus:
