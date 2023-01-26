@@ -116,6 +116,18 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** Should update the user that the image was processed
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
+* As a developer, I need to come up with a solution to make my RoboMower print more efficiently * 
+> * **Given:** The RoboMower
+> * **And:** The processed image
+> * **Then:** Should get the directions by calculating using Trigonometry 
+> * Time Estimate: 8 hours 
+> * Assigned: Jeff Luong, Tyler Tran
+* As a Hardware Developer, I need to modify to work with the Triangulation Program from the back-end * 
+> * **Given:** The instructions on how the program will work 
+> * **And:** The amount of research paper
+> * **Then:** Should able to list a number of parts to modify my RoboMower 
+> * Time Estimate: 4 hours 
+> * Assigned: Ashley Jacobs, Xing Zhou Li
 
 ## Sprint 4 Goals
 
