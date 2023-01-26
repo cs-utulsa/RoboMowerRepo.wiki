@@ -126,16 +126,19 @@ After getting ideas from the feedbacks from the open house, there is a lot thing
 ### Sprint Backlog 
 
 ### Front-End 
+The main goal for the team was to make the website to be a more friendly UI design to make it easier to look at for the user. Another goal was to these specific features to the website: Give an update to the user that the image was process and a display of the processed image 
+
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/214764942-cd065d36-5387-44a3-8b46-9e2cc3518687.png)
 
 ### Back-End 
+The main goal for the team was to research the CNC approach. After discussing and finding the triangulation approach was more efficient, the main goal for the team was to program the Triangulation Approach for the RoboMower. This would calculate the angles of both triangles. 
 
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/214765055-1533aed7-d743-4824-91c9-3038d66f5bfc.png)
 
 ### Hardware 
-This main goal was to research on what parts that were needed to be able to adapt to our new approach for printing the image.
+This main goal was to research on what parts that were needed to be able to adapt to our new approach for printing the image. No modification were added to the RoboMower because parts would not be available till Sprint 5.
 
 ### MVP Presentation
 https://docs.google.com/presentation/d/12lOCmM8ZzRz9Gl1M8zo3Vx5_1RoL78NZ5DmLOyEzgaU/edit?usp=sharing
