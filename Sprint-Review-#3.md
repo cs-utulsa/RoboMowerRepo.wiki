@@ -126,33 +126,58 @@ After getting ideas from the feedbacks from the open house, there is a lot thing
 ### Sprint Backlog 
 
 ### Front-End 
+#### Minimum Viable Product (MVP) 
 
 ### Back-End 
-The main goal
-
+#### Minimum Viable Product (MVP) 
 
 ### Hardware 
+#### Minimum Viable Product (MVP) 
 
-### Minimum Viable Product (MVP) 
+
+
 
 ## GitHub Update (1/19/2023) 
 
 ## Team Assignments: 
 ### Team Members Sprint #4 Focus:
+* Parker Williams: 
+> * Discussed with Professor Burris about CNC Approach
+> * Created the files on GitHub for GUI, Back End, and Hardware
+> * Worked on the presentation for Architecture Presentation 
+> * Worked on Sprint Review #1
+* Tyler Tran: 
+> * Collaborated with Jeff Luong on working on the Triangulation Approach
+> * Issued and Closed issues on the GitHub
+> * Merge pull request on the GitHub
+> * Created the Sprint Review Wiki on GitHub and Sprint Review Presentation
+* Ashley Jacobs 
+> * Compiled a list of parts for next update to prototype for Sprint 5
+> * Researched on CNC Approach and the parts that are needed for the project 
+* Xingzhou Li
+> * Collaborated with Jeff and Parker on plans for the Back-End of the RoboMower. 
+> * Provided resources on programming the hardware part for the RoboMower
+* Jeff Luong
+> * Mainly worked on the Triangulation Approach for the Back-End Developmen
+> * Worked on Sprint Review Presentation
+* Aidan Schiavone 
+> * Worked on the website for the Front-End Development 
+> * Updated the website to make it more UI Friendly 
+> * Added an update to give user update that their image was process 
 
 ### Roles: 
 * **Product Owner:** Parker Williams
 * **Scrum Master:** Tyler Tran
 * **Designer:** Parker Williams, Ashley Jacobs
 * **Back-End Developers:** Jeff Luong, Tyler Tran
-* **Front-End Developers:** Aidan Schiavone 
-* **Hardware:** Ashley Jacobs, Xingzhou Li 
+* **Front-End Developers:** Aidan Schiavone, Parker Williams 
+* **Hardware:** Ashley Jacobs, Xing Zhou Li 
 * **Technical Writer:** Tyler Tran
 
 ## Attendance For Sprint 4: 
 * Scrum Meeting #1 (January 12): All Attended 
 * Scrum Meeting #2 (January 19): All Attended 
-* Scrum Meeting #3 (January 24): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran
+* Scrum Meeting #3 (January 24): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran (Xing Zhou Li was sick)
 
 
 
