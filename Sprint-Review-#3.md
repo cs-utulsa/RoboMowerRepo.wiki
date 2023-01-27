@@ -88,46 +88,52 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should be able to give an example for me to know how it would look on the field. 
 > * Time Estimate: 4 hours
 > * Assigned: Aidan Schiavone
-* As a user, I want to be able to upload and use both JPG & PNG picture formats for the RoboMower. (Medium Priority) *
+* As a user, I want to be able to upload and use both JPG & PNG picture formats for the RoboMower. (Medium Priority) 
 > * **Given:** I uploaded either a JPG or PNG image to the GUI 
 > * **Then:** It should be able to run without any errors given back.
 > * Time Estimate: 2 hours
 > Assigned: Aidan Schiavone & Jeff Luong
-> As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers *
+> As a developer, I need my program to turn my image to convert it into black-and-white so I can turn it into a double array of binary numbers (High Priority)
 > * **Given:** An image that the user uploaded 
 > * **Then:** It should be able to process it and turn it into a double array of binary numbers
 > * Time Estimate: 3 hours
 > * Assigned: Jeff Luong 
-* As a user, I need to get the progress that shows what is printed on the lawn 
+* As a user, I need to get the progress that shows what is printed on the lawn (High Priority)
 > * **Given:** I was able to upload the image to the GUI
 > * **And:** The hub was able to process the image and able to send it to the mower
 > * **Then:** The GUI should be able to show a progress report on what is printed on the lawn
 > * Time Estimate: 5 hours 
 > * Assigned: Tyler Tran, Aidan Schiavone, Parker Williams
-* As a user, I need to be able for my Mower to detect the fence before hitting it
+* As a user, I need to be able for my Mower to detect the fence before hitting it (Medium Priority)
 > * **Given:** The width and the length of the yard
 > * **And:** There is a fence surrounding the yard
 > * **Then:** It should detect the fence before turning 
 > * Time Estimate: 4 hours 
 > * Assigned: Ashley Jacobs, Xingzhou Li
-* As a user, I wanted an update that my image was process by the GUI * 
+* As a user, I wanted an update that my image was process by the GUI (Medium Priority) * 
 > * **Given:** The image that the user was to be processed
 > * **And:** The GUI that can process the image 
 > * **Then:** Should update the user that the image was processed
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
-* As a developer, I need to come up with a solution to make my RoboMower print more efficiently * 
+* As a developer, I need to come up with a solution to make my RoboMower print more efficiently (High Priority)* 
 > * **Given:** The RoboMower
 > * **And:** The processed image
 > * **Then:** Should get the directions by calculating using Trigonometry 
 > * Time Estimate: 8 hours 
 > * Assigned: Jeff Luong, Tyler Tran
-* As a Hardware Developer, I need to modify to work with the Triangulation Program from the back-end * 
+* As a Hardware Developer, I need to modify to work with the Triangulation Program from the back-end (High Priority) * 
 > * **Given:** The instructions on how the program will work 
 > * **And:** The amount of research paper
 > * **Then:** Should able to list a number of parts to modify my RoboMower 
 > * Time Estimate: 4 hours 
 > * Assigned: Ashley Jacobs, Xing Zhou Li
+* As a developer, I need to figure out how to program the Triangulation approach to help satifsy my hardware component (High Priority) *
+> * **Given:** The research papers and resources 
+> * **And:** The libraries to help program the approach 
+> * **Then:** Should able to program the approach
+> * Time Estimate: 4 hours 
+
 
 ## Sprint 4 Goals
 
