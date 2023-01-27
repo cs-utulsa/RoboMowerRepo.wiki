@@ -163,6 +163,9 @@ The main goal for the team was to research the CNC approach. After discussing an
 ### Hardware 
 This main goal was to research on what parts that were needed to be able to adapt to our new approach for printing the image. No modification were added to the RoboMower because parts would not be available till Sprint 5.
 
+### Sketch 
+![image](https://user-images.githubusercontent.com/87620828/215005439-14266a71-83a8-4f7d-84ab-8654720e920b.png)
+
 ### MVP Presentation
 https://docs.google.com/presentation/d/12lOCmM8ZzRz9Gl1M8zo3Vx5_1RoL78NZ5DmLOyEzgaU/edit?usp=sharing
 
