@@ -1,10 +1,8 @@
 # Welcome to the RoboMowerRepo wiki!
+Description: This wiki page is dedicated to the RoboMower Project Team. Our main goal is to be able to upload an image and have it printed by a mower that works autonomously.
 
+## Meet the Team
 [Development Team](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Development-Team#robo-mower-development-team)
-
-[Product Requirments Document](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Product-Requirements-Document)
-
-[Research Gathering ](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Research-Gathering)
 
 ## Sprint Review
 > * [Sprint Review #1 (Sprint 1)](https://github.com/cs-utulsa/RoboMowerRepo/wiki/Sprint-Review-%231#sprint-review-1)
