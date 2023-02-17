@@ -221,14 +221,14 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 
 ## GitHub Update (1/25/2023)
 * Updated the Hardware Folder in main by merging the Motor Folder 
-* Created a documented Sprint Review #4 
-* Issued and closed issues that needed to be completed before the end of Sprint 4
-* Created a Milestone for Sprint 4
-* Close issues after finishing the things we wanted to complete by the end of sprint 4
+* Created a documented Sprint Review #4
+* Issued and closed issues that needed to be completed before the end of Sprint 5
+* Created a Milestone for Sprint 5
+* Close issues after finishing the things we wanted to complete by the end of sprint 5
 * Merged Updated Triangulation Folder onto the main (Has Autonomous Algorithm)
  
 ## Team Assignments: 
-### Team Members Sprint #4 Focus:
+### Team Members Sprint #5 Focus:
 * Parker Williams: 
 > * Worked on the website with nice UI and sign-in page 
 > * Worked on the presentation for Architecture Presentation 
@@ -259,7 +259,7 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 * **Hardware:** Ashley Jacobs, Xing Zhou Li 
 * **Technical Writer:** Tyler Tran, Parker Williams
 
-## Attendance For Sprint 4: 
+## Attendance For Sprint 5: 
 * Scrum Meeting #1 (January 26): All Attended 
 * Scrum Meeting #2 (February 2): No Meeting (Snow Week)
 * Scrum Meeting #3 (February 9): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran, Xing Zhou Li, (Parker Williams at Virginia for Cyber Corp)
