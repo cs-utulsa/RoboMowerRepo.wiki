@@ -110,34 +110,53 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** It should detect the fence before turning 
 > * Time Estimate: 4 hours 
 > * Assigned: Ashley Jacobs, Xingzhou Li
-* As a user, I wanted an update that my image was process by the GUI (Medium Priority) * 
+* As a user, I wanted an update that my image was process by the GUI (Medium Priority)  
 > * **Given:** The image that the user was to be processed
 > * **And:** The GUI that can process the image 
 > * **Then:** Should update the user that the image was processed
 > * Time Estimate: 5 hours 
 > * Assigned: Aidan Schiavone
-* As a developer, I need to come up with a solution to make my RoboMower print more efficiently (High Priority)* 
+* As a developer, I need to come up with a solution to make my RoboMower print more efficiently (High Priority)
 > * **Given:** The RoboMower
 > * **And:** The processed image
 > * **Then:** Should get the directions by calculating using Trigonometry 
 > * Time Estimate: 8 hours 
 > * Assigned: Jeff Luong, Tyler Tran
-* As a Hardware Developer, I need to modify to work with the Triangulation Program from the back-end (High Priority) * 
+* As a Hardware Developer, I need to modify to work with the Triangulation Program from the back-end (High Priority) 
 > * **Given:** The instructions on how the program will work 
 > * **And:** The amount of research paper
 > * **Then:** Should able to list a number of parts to modify my RoboMower 
 > * Time Estimate: 4 hours 
 > * Assigned: Ashley Jacobs, Xing Zhou Li
-* As a developer, I need to figure out how to program the Triangulation approach to help satifsy my hardware component (High Priority) *
+* As a developer, I need to figure out how to program the Triangulation approach to help satifsy my hardware component (High Priority) 
 > * **Given:** The research papers and resources 
 > * **And:** The libraries to help program the approach 
 > * **Then:** Should able to program the approach
 > * Time Estimate: 4 hours 
+> * Assigned: Tyler Tran, Jeff Luong
+* As a developer, I need to figure out how my dot program can move by itself rather than key input to show that it work properly (High Priority) *
+> * **Given:** The already worked on triangulation program
+> * **Then:** Should able to program an algorithm to make it move by itself
+> * Time Estimate: 7 hours 
+> * Assigned: Tyler Tran, Jeff Luong
+* As a front-end developer, I need to program a website that welcomes the user to a friendly UI and working buttons (High Priority) *
+> * **Given:** BootStrap program and examples
+> * **And:** Build tool program
+> * **Then:** Should able to program a friendly UI welcome page with functioning buttons
+> * Time Estimate: 6 hours 
+> * Assigned: Aidan Schiavone, Parker Williams
+* As a Hardware Developer, I need to figure out how to program the motors and assemble the prototype (High Priority) * 
+> * **Given:** The instructions, research papers 
+> * **And:** GitHub Public Repo
+> * **Then:** Should able to program the motor to function and assembled prototype #2 with the new 3WD Omni Wheel with Motors, Chassis, and RaspberryPi
+> * Time Estimate: 7 hours
+> * Assigned: Ashley Jacobs, Xingzhou Li
+ 
 
 
 ## Sprint 5 Goals
 
-For the start of sprint 5, after we got mostly our parts for the hardware, we understand that there is to both assembling the parts that we receive and the program that we need to program the new motors that came with our chassis. Things that we needed to update for this sprint were to modify both our front-end and back-end. Not only that, but we also had to conduct a test to see that all three teams' programs is working properly. For this sprint, we came up with the main plans
+For the start of sprint 5, after we got mostly our parts for the hardware, we understand that there is to both assembling the parts that we receive and the program that we need to program the new motors that came with our chassis. Things that we needed to update for this sprint were to modify both our front-end and back-end. Not only that, but we also had to conduct a test to see that all three teams' programs is working properly. For this sprint, we came up with the main plans. With the snow week happening in the first week of the sprint and exam week for the second week, we had trouble trying to make progress going until the middle of the second week of sprint #5. 
 
 * Fully assembled the prototype with new parts
 * Update back-end program where dot move by it self rather than having user input
@@ -149,11 +168,15 @@ For the start of sprint 5, after we got mostly our parts for the hardware, we un
 ### Sprint #5 Backlog 
 
 ### Front-End 
-The main goal for the team was to make the website to be a more friendly UI design to make it easier to look at for the user. Another goal was to these specific features to the website: Give an update to the user that the image was process and a display of the processed image 
+
+In this sprint, we wanted to create a landing page to create a presentable image for our project. Our current web application is functional, but not exactly the prettiest. A landing page allows us to create a more welcoming environment to future customers and investors. The following page was the result:
 
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/219532188-02a00f22-3906-4758-a7d5-4ecae192c0f3.png)
+This page was made using the Boostrap toolkit. This allowed us to use templates and comonents to easily create a page to our needs. This page has a signicantly more inviting tone than the web application and can be used as an entry point for customers to login to their account and manage their devices. Clicking the "Go Mow" button leads to the following sign in page:
+
 ![image](https://user-images.githubusercontent.com/87620828/219532228-2297269e-6bc7-4401-991e-346f4dd6d767.png)
+This is meant to show a proof of concept that the website could easily scale upwards with an increase in users. This login page would then redirect to our web application as shown previously.
 
 #### Test (These were test that was conducted front-end) 
 ![image](https://user-images.githubusercontent.com/87620828/219531988-01e3834a-e933-43eb-91d8-c448f33255cc.png)
