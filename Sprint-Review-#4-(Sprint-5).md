@@ -213,6 +213,8 @@ This primary goal was to assemble the new parts that came in. At the same time, 
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
 
 #### Test (These were test that was conducted for Integration)
+![image](https://user-images.githubusercontent.com/87620828/219534794-9e69ef55-76c3-4c8b-8948-75b10165c89a.png)
+![image](https://user-images.githubusercontent.com/87620828/219535427-e560557d-67b4-4a17-9220-011d5fc10878.png)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
@@ -259,8 +261,9 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 
 ## Attendance For Sprint 4: 
 * Scrum Meeting #1 (January 26): All Attended 
-* Scrum Meeting #2 (February 2): No Meeting
+* Scrum Meeting #2 (February 2): No Meeting (Snow Week)
 * Scrum Meeting #3 (February 9): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran, Xing Zhou Li, (Parker Williams at Virginia for Cyber Corp)
+* Scrum Meeting #4 (February 14): All Attended 
 
 
 
