@@ -207,7 +207,7 @@ This primary goal was to assemble the new parts that came in. At the same time, 
 #### Test (These were test that was conducted for Hardware)
 ![image](https://user-images.githubusercontent.com/87620828/219531236-a8e96504-10a4-4a0e-8bfe-5c9d59ed3765.png)
 ![image](https://user-images.githubusercontent.com/87620828/219531323-878d0f04-9bd4-47d1-a586-036a5e73666d.png)
-![image](https://user-images.githubusercontent.com/87620828/219531355-f3d7f550-2777-4db8-ab26-044b05c9a733.png)
+![image](https://user-images.githubusercontent.com/87620828/219535522-c93c110e-b8b5-46a1-8017-39e35912f7f9.png)
 
 ### Integration
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
