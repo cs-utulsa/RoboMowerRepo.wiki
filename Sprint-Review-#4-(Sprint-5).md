@@ -162,9 +162,8 @@ The main goal for the sprint was to modify the triangulation program where it wo
 
 #### Test (These were test that was conducted for back-end)
 ![image](https://user-images.githubusercontent.com/87620828/219529066-bfe469a3-03e0-4505-8bea-9c652da71dec.png)
-
-
-
+![image](https://user-images.githubusercontent.com/87620828/219529154-27bd25e8-327e-4106-8f30-02acabbb8168.png)
+![image](https://user-images.githubusercontent.com/87620828/219529176-44f4c937-3ba5-4df8-8d4b-dc0406f2a646.png)
 
 ### Hardware 
 This primary goal was to implement the parts to our prototype to make it adapt to our back-end program of using the Triangulation approach rather than the original approach that we did in the past. After getting the parts that we ordered for our prototype, we were able to implement/add the parts to the prototype. The main obstacle that we had was the instructions on how the motors were supposed to work, given that the instructions that were given to us were in Chinese. The good thing about our team is that Xingzhou Li speaks fluently in Chinese and was able to understand how to install and use the motors, defeating our one main obstacle. Below is our prototype with the parts installed. 
@@ -185,6 +184,7 @@ This primary goal was to implement the parts to our prototype to make it adapt t
 * Parker Williams: 
 > * Worked on the website with nice UI and sign-in page 
 > * Worked on the presentation for Architecture Presentation 
+> * Compiled number of tests for this sprint
 * Tyler Tran: 
 > * Programmed the algorithm for the Triangulation Approach program
 > * Issued and Closed issues on the GitHub
