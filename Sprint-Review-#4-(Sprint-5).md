@@ -172,11 +172,15 @@ For the start of sprint 5, after we got mostly our parts for the hardware, we un
 In this sprint, we wanted to create a landing page to create a presentable image for our project. Our current web application is functional, but not exactly the prettiest. A landing page allows us to create a more welcoming environment to future customers and investors. The following page was the result:
 
 #### Minimum Viable Product (MVP) 
-![image](https://user-images.githubusercontent.com/87620828/219532188-02a00f22-3906-4758-a7d5-4ecae192c0f3.png)
 This page was made using the Boostrap toolkit. This allowed us to use templates and comonents to easily create a page to our needs. This page has a signicantly more inviting tone than the web application and can be used as an entry point for customers to login to their account and manage their devices. Clicking the "Go Mow" button leads to the following sign in page:
 
-![image](https://user-images.githubusercontent.com/87620828/219532228-2297269e-6bc7-4401-991e-346f4dd6d767.png)
+![image](https://user-images.githubusercontent.com/87620828/219532188-02a00f22-3906-4758-a7d5-4ecae192c0f3.png)
+
+
 This is meant to show a proof of concept that the website could easily scale upwards with an increase in users. This login page would then redirect to our web application as shown previously.
+
+![image](https://user-images.githubusercontent.com/87620828/219532228-2297269e-6bc7-4401-991e-346f4dd6d767.png)
+
 
 #### Test (These were test that was conducted front-end) 
 ![image](https://user-images.githubusercontent.com/87620828/219531988-01e3834a-e933-43eb-91d8-c448f33255cc.png)
