@@ -137,16 +137,16 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 ## Sprint 5 Goals
 
-Once we finish research for our triangulation and got worked done for the approach by using the programming language Python and the provided package of PyGame, 
+For the start of sprint 5, after we got mostly our parts for the hardware, we understand that there is of both assembling the parts that we receive and the program that we need to program the new motors that came with our chassis. Things that we needed to update for this sprint was to modify both our front-end and back-end. Not only that, we also had to conduct test to see that all three teams program is working properly. For this sprint, we came up the main plans
 
-* Start implementing a new approach for our Back-End 
-* Compile a list of parts to build prototype 3 for Sprint 5
-* Update and add more features to the website 
-* Complete Sprint Review #3 and update the GitHub with new issues 
-* Research CNC Approach to see if it is efficient 
-* Discuss our approach with the Department Chair of the Physics and Professor Burris in the Art Department 
+* Fully assembled the prototype with new parts
+* Update back-end program where dot move by it self rather than having user input
+* Update trig mathematics in the back-end program to make it more precise
+* Complete Sprint Review #4 and update the GitHub with new issues 
+* Create a website that has a friendly welcome screen and a sign-in page
+* Test all three team program to see if it works properly and that they work properly with each other
 
-### Sprint Backlog 
+### Sprint #5 Backlog 
 
 ### Front-End 
 The main goal for the team was to make the website to be a more friendly UI design to make it easier to look at for the user. Another goal was to these specific features to the website: Give an update to the user that the image was process and a display of the processed image 
@@ -167,6 +167,8 @@ The main goal for the sprint was to modify the triangulation program where it wo
 
 ### Hardware 
 This primary goal was to implement the parts to our prototype to make it adapt to our back-end program of using the Triangulation approach rather than the original approach that we did in the past. After getting the parts that we ordered for our prototype, we were able to implement/add the parts to the prototype. The main obstacle that we had was the instructions on how the motors were supposed to work, given that the instructions that were given to us were in Chinese. The good thing about our team is that Xingzhou Li speaks fluently in Chinese and was able to understand how to install and use the motors, defeating our one main obstacle. Below is our prototype with the parts installed. 
+
+#### Test (These were test that was conducted for back-end)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
