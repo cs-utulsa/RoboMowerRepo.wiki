@@ -135,9 +135,9 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * Time Estimate: 4 hours 
 
 
-## Sprint 4 Goals
+## Sprint 5 Goals
 
-After getting ideas from the feedbacks from the open house, there is a lot things that needed to be changed to our Robo Mower. Things that we decided on changing was our Hub, a redesign update on our website to make it easier to look at for the users, and modifying our prototype with new parts. Given that our old approach was not efficient enough, we needed a new plan 
+Once we finish research for our triangulation and got worked done for the approach by using the programming language Python and the provided package of PyGame, 
 
 * Start implementing a new approach for our Back-End 
 * Compile a list of parts to build prototype 3 for Sprint 5
