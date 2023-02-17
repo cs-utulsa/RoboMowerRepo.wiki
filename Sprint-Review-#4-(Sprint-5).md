@@ -152,7 +152,13 @@ For the start of sprint 5, after we got mostly our parts for the hardware, we un
 The main goal for the team was to make the website to be a more friendly UI design to make it easier to look at for the user. Another goal was to these specific features to the website: Give an update to the user that the image was process and a display of the processed image 
 
 #### Minimum Viable Product (MVP) 
-![image](https://user-images.githubusercontent.com/87620828/214764942-cd065d36-5387-44a3-8b46-9e2cc3518687.png)
+![image](https://user-images.githubusercontent.com/87620828/219532188-02a00f22-3906-4758-a7d5-4ecae192c0f3.png)
+![image](https://user-images.githubusercontent.com/87620828/219532228-2297269e-6bc7-4401-991e-346f4dd6d767.png)
+
+#### Test (These were test that was conducted front-end) 
+![image](https://user-images.githubusercontent.com/87620828/219531988-01e3834a-e933-43eb-91d8-c448f33255cc.png)
+![image](https://user-images.githubusercontent.com/87620828/219532011-e6d31911-9f43-49a5-9c76-ad8fbbaea252.png)
+![image](https://user-images.githubusercontent.com/87620828/219532058-bd1f8557-927b-44fb-bc13-6dc49a25526d.png)
 
 ### Back-End 
 The main goal for the sprint was to modify the triangulation program so that it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed several tests to make sure everything is working correctly with our program for the back-end.
