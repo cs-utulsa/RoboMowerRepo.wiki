@@ -137,7 +137,7 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 
 ## Sprint 5 Goals
 
-For the start of sprint 5, after we got mostly our parts for the hardware, we understand that there is of both assembling the parts that we receive and the program that we need to program the new motors that came with our chassis. Things that we needed to update for this sprint was to modify both our front-end and back-end. Not only that, we also had to conduct test to see that all three teams program is working properly. For this sprint, we came up the main plans
+For the start of sprint 5, after we got mostly our parts for the hardware, we understand that there is to both assembling the parts that we receive and the program that we need to program the new motors that came with our chassis. Things that we needed to update for this sprint were to modify both our front-end and back-end. Not only that, but we also had to conduct a test to see that all three teams' programs is working properly. For this sprint, we came up with the main plans
 
 * Fully assembled the prototype with new parts
 * Update back-end program where dot move by it self rather than having user input
@@ -155,7 +155,7 @@ The main goal for the team was to make the website to be a more friendly UI desi
 ![image](https://user-images.githubusercontent.com/87620828/214764942-cd065d36-5387-44a3-8b46-9e2cc3518687.png)
 
 ### Back-End 
-The main goal for the sprint was to modify the triangulation program where it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed a number of test to make sure everything is working correctly with our program for back-end.
+The main goal for the sprint was to modify the triangulation program so that it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed several tests to make sure everything is working correctly with our program for the back-end.
 
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/219527811-947b53ed-e345-4b91-94ad-d659145aedb6.png)
@@ -166,9 +166,20 @@ The main goal for the sprint was to modify the triangulation program where it wo
 ![image](https://user-images.githubusercontent.com/87620828/219529176-44f4c937-3ba5-4df8-8d4b-dc0406f2a646.png)
 
 ### Hardware 
-This primary goal was to implement the parts to our prototype to make it adapt to our back-end program of using the Triangulation approach rather than the original approach that we did in the past. After getting the parts that we ordered for our prototype, we were able to implement/add the parts to the prototype. The main obstacle that we had was the instructions on how the motors were supposed to work, given that the instructions that were given to us were in Chinese. The good thing about our team is that Xingzhou Li speaks fluently in Chinese and was able to understand how to install and use the motors, defeating our one main obstacle. Below is our prototype with the parts installed. 
+This primary goal was to assemble the new parts that came in. At the same time, we researched programs on ways to control the motor and the prototype. Lastly, we did a few tests to understand what needs to be done for hardware for the next sprint. 
 
-#### Test (These were test that was conducted for back-end)
+#### Minimum Viable Product (MVP)
+![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
+
+#### Test (These were test that was conducted for Hardware)
+![image](https://user-images.githubusercontent.com/87620828/219531236-a8e96504-10a4-4a0e-8bfe-5c9d59ed3765.png)
+![image](https://user-images.githubusercontent.com/87620828/219531323-878d0f04-9bd4-47d1-a586-036a5e73666d.png)
+![image](https://user-images.githubusercontent.com/87620828/219531355-f3d7f550-2777-4db8-ab26-044b05c9a733.png)
+
+### Integration
+Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
+
+#### Test (These were test that was conducted for Integration)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
