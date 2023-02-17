@@ -155,54 +155,52 @@ The main goal for the team was to make the website to be a more friendly UI desi
 ![image](https://user-images.githubusercontent.com/87620828/214764942-cd065d36-5387-44a3-8b46-9e2cc3518687.png)
 
 ### Back-End 
-The main goal for the team was to research the CNC approach. After discussing and finding the triangulation approach was more efficient, the main goal for the team was to program the Triangulation Approach for the RoboMower. This would calculate the angles of both triangles. 
+The main goal for the sprint was to modify the triangulation program where it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed a number of test to make sure everything is working correctly with our program for back-end.
 
 #### Minimum Viable Product (MVP) 
-![image](https://user-images.githubusercontent.com/87620828/214765055-1533aed7-d743-4824-91c9-3038d66f5bfc.png)
+![image](https://user-images.githubusercontent.com/87620828/219527811-947b53ed-e345-4b91-94ad-d659145aedb6.png)
+
+#### Test (These were test that was conducted for back-end)
+![image](https://user-images.githubusercontent.com/87620828/219529066-bfe469a3-03e0-4505-8bea-9c652da71dec.png)
+
+
+
 
 ### Hardware 
 This primary goal was to implement the parts to our prototype to make it adapt to our back-end program of using the Triangulation approach rather than the original approach that we did in the past. After getting the parts that we ordered for our prototype, we were able to implement/add the parts to the prototype. The main obstacle that we had was the instructions on how the motors were supposed to work, given that the instructions that were given to us were in Chinese. The good thing about our team is that Xingzhou Li speaks fluently in Chinese and was able to understand how to install and use the motors, defeating our one main obstacle. Below is our prototype with the parts installed. 
 
-### Sketch for Prototype 2
-
-### MVP Presentation
-https://docs.google.com/presentation/d/1grdf8UcIw4qrv_1pyNE2MduMym8iE8IxAK40PCuysGs/edit?usp=sharing
-
 ### Burndown Chart 
-![image](https://user-images.githubusercontent.com/87620828/214765293-ba0ff5f9-f529-40b3-9378-0f8a643f4b09.png)
+![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
 
-## Github Update (1/25/2023)
-* Merged updated GUI Folder and PyGame Folder (Triangulation Approach)
-* Created a documented Sprint Review #3 
+## GitHub Update (1/25/2023)
+* Updated the Hardware Folder in main by merging the Motor Folder 
+* Created a documented Sprint Review #4 
 * Issued and closed issues that needed to be completed before the end of Sprint 4
 * Created a Milestone for Sprint 4
 * Close issues after finishing the things we wanted to complete by the end of sprint 4
-
+* Merged Updated Triangulation Folder onto the main (Has Autonomous Algorithm)
+ 
 ## Team Assignments: 
 ### Team Members Sprint #4 Focus:
 * Parker Williams: 
-> * Discussed with Professor Burris about CNC Approach
-> * Created the files on GitHub for GUI, Back End, and Hardware
+> * Worked on the website with nice UI and sign-in page 
 > * Worked on the presentation for Architecture Presentation 
-> * Worked on Sprint Review #1
 * Tyler Tran: 
-> * Collaborated with Jeff Luong on working on the Triangulation Approach
+> * Programmed the algorithm for the Triangulation Approach program
 > * Issued and Closed issues on the GitHub
 > * Merge pull request on the GitHub
 > * Created the Sprint Review Wiki on GitHub and Sprint Review Presentation
 * Ashley Jacobs 
-> * Compiled a list of parts for next update to prototype for Sprint 5
-> * Researched on CNC Approach and the parts that are needed for the project 
+> * Build prototype #2 with the new parts by assembling the parts
+> * Wired the Raspberry Pi for the hardware 
 * Xingzhou Li
-> * Research on the CNC Approach 
-> * Assisted Ashley Jacobs with compiling the part list for Sprint 5
+> * Program the motor code for the motor for hardware
+> * Researched on the motor and helped assembled the prototype
 * Jeff Luong
-> * Mainly worked on the Triangulation Approach for the Back-End Developmen
-> * Worked on Sprint Review Presentation
+> * Helped with programming the motor
+> * Continue with working on the back-end program
 * Aidan Schiavone 
-> * Worked on the website for the Front-End Development 
-> * Updated the website to make it more UI Friendly 
-> * Added an update to give user an update that their image was a process 
+> * Continuation working on the website 
 
 ### Roles: 
 * **Product Owner:** Parker Williams
@@ -217,7 +215,6 @@ https://docs.google.com/presentation/d/1grdf8UcIw4qrv_1pyNE2MduMym8iE8IxAK40PCuy
 * Scrum Meeting #1 (January 26): All Attended 
 * Scrum Meeting #2 (February 2): No Meeting
 * Scrum Meeting #3 (February 9): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran, Xing Zhou Li, (Parker Williams at Virginia for Cyber Corp)
-
 
 
 
