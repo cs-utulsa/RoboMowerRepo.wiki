@@ -246,7 +246,7 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 > * Helped with programming the motor
 > * Continue with working on the back-end program
 * Aidan Schiavone 
-> * Continuation working on the website 
+> * Continuation working on the website by providing update 
 
 ### Roles: 
 * **Product Owner:** Parker Williams
@@ -255,7 +255,7 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 * **Back-End Developers:** Jeff Luong, Tyler Tran
 * **Front-End Developers:** Aidan Schiavone, Parker Williams 
 * **Hardware:** Ashley Jacobs, Xing Zhou Li 
-* **Technical Writer:** Tyler Tran
+* **Technical Writer:** Tyler Tran, Parker Williams
 
 ## Attendance For Sprint 4: 
 * Scrum Meeting #1 (January 26): All Attended 
