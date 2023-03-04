@@ -184,8 +184,13 @@ This is meant to show a proof of concept that the website could easily scale upw
 
 #### Test (These were test that was conducted front-end) 
 ![image](https://user-images.githubusercontent.com/87620828/219531988-01e3834a-e933-43eb-91d8-c448f33255cc.png)
+Writer: Parker Williams
+
 ![image](https://user-images.githubusercontent.com/87620828/219532011-e6d31911-9f43-49a5-9c76-ad8fbbaea252.png)
+Writer: Parker Williams
+
 ![image](https://user-images.githubusercontent.com/87620828/219532058-bd1f8557-927b-44fb-bc13-6dc49a25526d.png)
+Writer: Tyler Tran
 
 ### Back-End 
 The main goal for the sprint was to modify the triangulation program so that it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed several tests to make sure everything is working correctly with our program for the back-end.
@@ -193,10 +198,15 @@ The main goal for the sprint was to modify the triangulation program so that it 
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/219527811-947b53ed-e345-4b91-94ad-d659145aedb6.png)
 
-#### Test (These were test that was conducted for back-end)
+#### Test (These were test that was conducted for back-end) 
 ![image](https://user-images.githubusercontent.com/87620828/219529066-bfe469a3-03e0-4505-8bea-9c652da71dec.png)
+Writer: Tyler Tran 
+
 ![image](https://user-images.githubusercontent.com/87620828/219529154-27bd25e8-327e-4106-8f30-02acabbb8168.png)
+Writer: Jeff Luong
+
 ![image](https://user-images.githubusercontent.com/87620828/219529176-44f4c937-3ba5-4df8-8d4b-dc0406f2a646.png)
+Writer: Tyler Tran
 
 ### Hardware 
 This primary goal was to assemble the new parts that came in. At the same time, we researched programs on ways to control the motor and the prototype. Lastly, we did a few tests to understand what needs to be done for hardware for the next sprint. 
@@ -204,10 +214,15 @@ This primary goal was to assemble the new parts that came in. At the same time, 
 #### Minimum Viable Product (MVP)
 ![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
 
-#### Test (These were test that was conducted for Hardware)
+#### Test (These were tested that was conducted for Hardware)
 ![image](https://user-images.githubusercontent.com/87620828/219531236-a8e96504-10a4-4a0e-8bfe-5c9d59ed3765.png)
+Writer: Ashley Jacobs
+
 ![image](https://user-images.githubusercontent.com/87620828/219531323-878d0f04-9bd4-47d1-a586-036a5e73666d.png)
+Writer: Ashley Jacobs
+
 ![image](https://user-images.githubusercontent.com/87620828/219535522-c93c110e-b8b5-46a1-8017-39e35912f7f9.png)
+Writer: Tyler Tran
 
 ### Integration
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
