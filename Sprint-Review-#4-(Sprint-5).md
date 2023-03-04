@@ -198,9 +198,9 @@ The main goal for the sprint was to modify the triangulation program so that it 
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/219527811-947b53ed-e345-4b91-94ad-d659145aedb6.png)
 
-#### Test (These were test that was conducted for back-end) 
+#### Test (These were tested that was conducted for the back-end) 
 ![image](https://user-images.githubusercontent.com/87620828/219529066-bfe469a3-03e0-4505-8bea-9c652da71dec.png)
-Writer: Tyler Tran 
+Writer: Jeff Luong
 
 ![image](https://user-images.githubusercontent.com/87620828/219529154-27bd25e8-327e-4106-8f30-02acabbb8168.png)
 Writer: Jeff Luong
