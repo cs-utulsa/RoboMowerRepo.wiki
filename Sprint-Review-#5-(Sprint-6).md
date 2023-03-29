@@ -230,7 +230,7 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 #### Test (These were tested that were conducted for Integration)
 
 ### Burndown Chart 
-![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
+![image](https://user-images.githubusercontent.com/87620828/228576410-a2ea4252-4d4a-46b3-9117-5c8178bebb4a.png)
 
 ## GitHub Update (1/25/2023)
 * Updated both Hardware and Back End folders 
