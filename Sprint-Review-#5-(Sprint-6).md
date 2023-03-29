@@ -227,12 +227,12 @@ Writer: Ashley Jacobs
 ### Integration
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
 
-#### Test (These were tested that were conducted for Integration)
+#### Test (These were tests that were conducted for Integration)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/228576410-a2ea4252-4d4a-46b3-9117-5c8178bebb4a.png)
 
-## GitHub Update (1/25/2023)
+## GitHub Update (3/29/2023)
 * Updated both Hardware and Back End folders 
 * Created a documented Sprint Review #5
 * Issued and closed issues that needed to be completed before the end of Sprint 6
@@ -241,11 +241,10 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 * Uploaded Draw.py, TurtleToGPIO.py, and GPIOToArudino.py to the Back End folder
 
 ## Team Assignments: 
-### Team Members Sprint #5 Focus:
+### Team Members Sprint #6 Focus:
 * Parker Williams: 
-> * Worked on the website with nice UI and sign-in page 
-> * Worked on the presentation for Architecture Presentation 
-> * Compiled number of tests for this sprint
+> * Continuation on the website with a nice UI and sign-in page 
+> * Solder the Prototype and program the Hardware
 * Tyler Tran: 
 > * Programmed the Draw.py, TurtleToGPIO.py, and GPIOtoArduino.py program 
 > * Worked on both the Sprint presentation and Sprint review
@@ -253,12 +252,14 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 * Ashley Jacobs 
 > * Build prototype #2 with the new parts by assembling the parts
 > * Wired the Raspberry Pi for the hardware 
+> * Researched on more parts for the prototype
 * Xingzhou Li
 > * Program the motor code for the motor for hardware
-> * Researched on the motor and helped assembled the prototype
+> * Researched the motor and helped assembled the prototype
 * Jeff Luong
 > * Program the prototype to move
-> * Wired the prototype
+> * Hardwired the prototype
+> * Researched Vive VR for Prototype
 * Aidan Schiavone 
 > * Continuation working on the website by providing an update 
 
