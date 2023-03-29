@@ -273,10 +273,10 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 * **Technical Writer:** Tyler Tran, Parker Williams
 
 ## Attendance For Sprint 6: 
-* Scrum Meeting #1 (January 26): All Attended 
-* Scrum Meeting #2 (February 2): No Meeting (Snow Week)
-* Scrum Meeting #3 (February 9): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran, Xing Zhou Li, (Parker Williams at Virginia for Cyber Corp)
-* Scrum Meeting #4 (February 14): All Attended 
+* Scrum Meeting #1 (February 23): All Attended
+* Scrum Meeting #2 (March 2): All Attended except for Xingzhou (Sick)
+* Scrum Meeting #3 (March 28): All Attended except Aidan (Sick)
+
 
 
 
