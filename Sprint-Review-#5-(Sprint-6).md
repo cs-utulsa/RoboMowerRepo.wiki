@@ -187,13 +187,15 @@ Writer: Parker Williams
 Writer: Tyler Tran
 
 ### Back-End 
-The main goal for the sprint was to modify the triangulation program so that it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed several tests to make sure everything is working correctly with our program for the back-end.
+The main goal for the sprint was to work on a new approach for the drawing program to send commands to the prototype. Best solution: Turtle Program. For this sprint, we are able to create a Turtle program that converts a 2D binary array to a Turtle program by creating a snake-like pattern. After that, we created a program that converts the turtle program into the Raspberry Pi commands, where we merged our Draw.py program into a TurtleToGPIO.py program. Finally, we created another program that converts the Raspberry Pi commands that will convert to Arduino commands, functioning our prototype on what it needs to do, when to turn on and off the blades, and when to move left, right, up, or down. For the Draw.py program, we tested the program that uploads a 2D binary array art of a boat to test if the algorithm is working correctly.
 
 #### Minimum Viable Product (MVP) 
 ![image](https://user-images.githubusercontent.com/87620828/228417900-b5afedb0-e11b-4059-a0df-4fe932ce335c.png)
+
 Algorithm For Draw.py that uses Turtle Library 
 
 ![image](https://user-images.githubusercontent.com/87620828/228417792-9c502fcb-d97d-456a-b9f8-47de8c9756d1.png)
+
 A 2D Binary Array of a boat drawn on Draw.py
 
 #### Test (These were tests that was conducted for the back-end) 
@@ -210,14 +212,14 @@ This primary goal was to assemble the new parts that came in. At the same time, 
 ![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
 
 #### Test (These were tested that was conducted for Hardware)
-![image](https://user-images.githubusercontent.com/87620828/219531236-a8e96504-10a4-4a0e-8bfe-5c9d59ed3765.png)
+![image](https://user-images.githubusercontent.com/87620828/228418655-a86b5a7e-cbe0-4b36-b5ff-d2c8c2673b3c.png)
 Writer: Ashley Jacobs
 
-![image](https://user-images.githubusercontent.com/87620828/219531323-878d0f04-9bd4-47d1-a586-036a5e73666d.png)
+![image](https://user-images.githubusercontent.com/87620828/228418671-6fb948c4-31ac-4b75-ac8a-4e7e7f2825f2.png)
 Writer: Ashley Jacobs
 
-![image](https://user-images.githubusercontent.com/87620828/219535522-c93c110e-b8b5-46a1-8017-39e35912f7f9.png)
-Writer: Tyler Tran
+![image](https://user-images.githubusercontent.com/87620828/228418686-0b4a7e06-5e7a-4670-ad35-25fb02a7a7d5.png)
+Writer: Ashley Jacobs
 
 ### Integration
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
