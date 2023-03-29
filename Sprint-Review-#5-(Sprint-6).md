@@ -134,18 +134,18 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 > * **Then:** Should able to program the approach
 > * Time Estimate: 4 hours 
 > * Assigned: Tyler Tran, Jeff Luong
-* As a developer, I need to figure out how my dot program can move by itself rather than key input to show that it work properly (High Priority) *
+* As a developer, I need to figure out how my dot program can move by itself rather than key input to show that it work properly (High Priority) 
 > * **Given:** The already worked on triangulation program
 > * **Then:** Should able to program an algorithm to make it move by itself
 > * Time Estimate: 7 hours 
 > * Assigned: Tyler Tran, Jeff Luong
-* As a front-end developer, I need to program a website that welcomes the user to a friendly UI and working buttons (High Priority) *
+* As a front-end developer, I need to program a website that welcomes the user to a friendly UI and working buttons (High Priority) 
 > * **Given:** BootStrap program and examples
 > * **And:** Build tool program
 > * **Then:** Should able to program a friendly UI welcome page with functioning buttons
 > * Time Estimate: 6 hours 
 > * Assigned: Aidan Schiavone, Parker Williams
-* As a Hardware Developer, I need to figure out how to program the motors and assemble the prototype (High Priority) * 
+* As a Hardware Developer, I need to figure out how to program the motors and assemble the prototype (High Priority) 
 > * **Given:** The instructions, research papers 
 > * **And:** GitHub Public Repo
 > * **Then:** Should able to program the motor to function and assembled prototype #2 with the new 3WD Omni Wheel with Motors, Chassis, and RaspberryPi
