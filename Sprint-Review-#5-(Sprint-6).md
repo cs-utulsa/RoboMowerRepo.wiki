@@ -154,33 +154,27 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
  
 
 
-## Sprint 5 Goals
+## Sprint 6 Goals
 
-For the start of sprint 5, after we got mostly our parts for the hardware, we understand that there is to both assembling the parts that we receive and the program that we need to program the new motors that came with our chassis. Things that we needed to update for this sprint were to modify both our front-end and back-end. Not only that, but we also had to conduct a test to see that all three teams' programs is working properly. For this sprint, we came up with the main plans. With the snow week happening in the first week of the sprint and exam week for the second week, we had trouble trying to make progress going until the middle of the second week of sprint #5. 
+For the start of sprint 6, given the idea that we had two weeks of WowMe Presentation and a week of spring break, our main idea is that we know as a team that there are still a lot of things that we have to do to meet the end of our sprint 6 goals. While programming for the back-end and the hardware side was able to get a lot of things done and the front end was close to finishing, we put less amount of work into sprint 6 rather than the past few sprints we did in the past. For sprint 6, the goals that we plan on achieving before the end were: 
 
-* Fully assembled the prototype with new parts
-* Update back-end program where dot move by it self rather than having user input
-* Update trig mathematics in the back-end program to make it more precise
-* Complete Sprint Review #4 and update the GitHub with new issues 
-* Create a website that has a friendly welcome screen and a sign-in page
+* Move the Prototype left, right, up, down, and go in a circling motion while also moving snake like
+* Debug the program for the backend program and update the TurtleToRaspberryPi.py commands
+* Put more progress on the website
+* Complete Sprint Review #5 and update the GitHub with new issues for Sprint 7
+* Complete our test for each team and have each team member complete a total of 3 test
 * Test all three team program to see if it works properly and that they work properly with each other
 
-### Sprint #5 Backlog 
+### Sprint #6 Backlog 
 
 ### Front-End 
 
-In this sprint, we wanted to create a landing page to create a presentable image for our project. Our current web application is functional, but not exactly the prettiest. A landing page allows us to create a more welcoming environment to future customers and investors. The following page was the result:
+In this sprint, given that our website looks user-friendly and was able to navigate, we didn't put as much work as the other group such as the Hardware and the Backend. The only thing we did in this section updated the website a bit more. 
 
 #### Minimum Viable Product (MVP) 
-This page was made using the Boostrap toolkit. This allowed us to use templates and comonents to easily create a page to our needs. This page has a signicantly more inviting tone than the web application and can be used as an entry point for customers to login to their account and manage their devices. Clicking the "Go Mow" button leads to the following sign in page:
+The website is the exact same layout as in the Sprint Review #4. Only a few updates were made and tests were conducted on the website to make sure everything was working correctly.
 
 ![image](https://user-images.githubusercontent.com/87620828/219532188-02a00f22-3906-4758-a7d5-4ecae192c0f3.png)
-
-
-This is meant to show a proof of concept that the website could easily scale upwards with an increase in users. This login page would then redirect to our web application as shown previously.
-
-![image](https://user-images.githubusercontent.com/87620828/219532228-2297269e-6bc7-4401-991e-346f4dd6d767.png)
-
 
 #### Test (These were test that was conducted front-end) 
 ![image](https://user-images.githubusercontent.com/87620828/219531988-01e3834a-e933-43eb-91d8-c448f33255cc.png)
