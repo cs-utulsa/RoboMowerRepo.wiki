@@ -211,7 +211,7 @@ This primary goal was to assemble the new parts that came in. At the same time, 
 #### Minimum Viable Product (MVP)
 ![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
 
-#### Test (These were tested that was conducted for Hardware)
+#### Test (These were tests that was conducted for Hardware)
 ![image](https://user-images.githubusercontent.com/87620828/228418655-a86b5a7e-cbe0-4b36-b5ff-d2c8c2673b3c.png)
 Writer: Ashley Jacobs
 
@@ -224,9 +224,7 @@ Writer: Ashley Jacobs
 ### Integration
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
 
-#### Test (These were test that was conducted for Integration)
-![image](https://user-images.githubusercontent.com/87620828/219534794-9e69ef55-76c3-4c8b-8948-75b10165c89a.png)
-![image](https://user-images.githubusercontent.com/87620828/219535427-e560557d-67b4-4a17-9220-011d5fc10878.png)
+#### Test (These were tested that was conducted for Integration)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
@@ -246,10 +244,9 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 > * Worked on the presentation for Architecture Presentation 
 > * Compiled number of tests for this sprint
 * Tyler Tran: 
-> * Programmed the algorithm for the Triangulation Approach program
-> * Issued and Closed issues on the GitHub
-> * Merge pull request on the GitHub
-> * Created the Sprint Review Wiki on GitHub and Sprint Review Presentation
+> * Programmed the Draw.py, TurtleToGPIO.py, and GPIOtoArduino.py program 
+> * Worked on both the Sprint presentation and Sprint review
+> * Maintained the GitHub Repository
 * Ashley Jacobs 
 > * Build prototype #2 with the new parts by assembling the parts
 > * Wired the Raspberry Pi for the hardware 
@@ -257,10 +254,10 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 > * Program the motor code for the motor for hardware
 > * Researched on the motor and helped assembled the prototype
 * Jeff Luong
-> * Helped with programming the motor
-> * Continue with working on the back-end program
+> * Program the prototype to move
+> * Wired the prototype
 * Aidan Schiavone 
-> * Continuation working on the website by providing update 
+> * Continuation working on the website by providing an update 
 
 ### Roles: 
 * **Product Owner:** Parker Williams
@@ -271,7 +268,7 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 * **Hardware:** Ashley Jacobs, Xing Zhou Li 
 * **Technical Writer:** Tyler Tran, Parker Williams
 
-## Attendance For Sprint 5: 
+## Attendance For Sprint 6: 
 * Scrum Meeting #1 (January 26): All Attended 
 * Scrum Meeting #2 (February 2): No Meeting (Snow Week)
 * Scrum Meeting #3 (February 9): Aidan Schiavone, Ashley Jacobs, Jeff Luong, Tyler Tran, Xing Zhou Li, (Parker Williams at Virginia for Cyber Corp)
