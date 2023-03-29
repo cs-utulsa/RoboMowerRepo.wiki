@@ -209,7 +209,7 @@ A 2D Binary Array of a boat drawn on Draw.py
 This primary goal was to program the Prototype to move. Given that our main objective was to just get it to move, we had user input to control the prototype by using the keys WASD. Our main goal was to have the prototype move up, left, right, and down while also using all of the omni wheels to complete the correct movement. 
 
 #### Minimum Viable Product (MVP)
-![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
+![image](https://user-images.githubusercontent.com/87620828/228563446-065b8c71-7290-419a-98fb-05682700645c.png)
 
 #### Test (These were tests that were conducted for Hardware)
 ![image](https://user-images.githubusercontent.com/87620828/228418655-a86b5a7e-cbe0-4b36-b5ff-d2c8c2673b3c.png)
