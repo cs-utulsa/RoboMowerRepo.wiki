@@ -211,20 +211,23 @@ This primary goal was to program the Prototype to move. Given that our main obje
 #### Minimum Viable Product (MVP)
 ![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
 
-#### Test (These were tests that was conducted for Hardware)
+#### Test (These were tests that were conducted for Hardware)
 ![image](https://user-images.githubusercontent.com/87620828/228418655-a86b5a7e-cbe0-4b36-b5ff-d2c8c2673b3c.png)
+
 Writer: Ashley Jacobs
 
 ![image](https://user-images.githubusercontent.com/87620828/228418671-6fb948c4-31ac-4b75-ac8a-4e7e7f2825f2.png)
+
 Writer: Ashley Jacobs
 
 ![image](https://user-images.githubusercontent.com/87620828/228418686-0b4a7e06-5e7a-4670-ad35-25fb02a7a7d5.png)
+
 Writer: Ashley Jacobs
 
 ### Integration
 Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
 
-#### Test (These were tested that was conducted for Integration)
+#### Test (These were tested that were conducted for Integration)
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
