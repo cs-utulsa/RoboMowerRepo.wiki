@@ -190,17 +190,18 @@ Writer: Tyler Tran
 The main goal for the sprint was to modify the triangulation program so that it would be able to move the dot autonomously while giving the correct angles for both triangles by using an algorithm. At the same, we updated the mathematics of the trigonometry math to make sure that the angle are still correct. We completed several tests to make sure everything is working correctly with our program for the back-end.
 
 #### Minimum Viable Product (MVP) 
-![image](https://user-images.githubusercontent.com/87620828/219527811-947b53ed-e345-4b91-94ad-d659145aedb6.png)
+![image](https://user-images.githubusercontent.com/87620828/228417900-b5afedb0-e11b-4059-a0df-4fe932ce335c.png)
+Algorithm For Draw.py that uses Turtle Library 
 
-#### Test (These were tested that was conducted for the back-end) 
-![image](https://user-images.githubusercontent.com/87620828/219529066-bfe469a3-03e0-4505-8bea-9c652da71dec.png)
-Writer: Jeff Luong
+![image](https://user-images.githubusercontent.com/87620828/228417792-9c502fcb-d97d-456a-b9f8-47de8c9756d1.png)
+A 2D Binary Array of a boat drawn on Draw.py
 
-![image](https://user-images.githubusercontent.com/87620828/219529154-27bd25e8-327e-4106-8f30-02acabbb8168.png)
-Writer: Jeff Luong
+#### Test (These were tests that was conducted for the back-end) 
+![image](https://user-images.githubusercontent.com/87620828/228417574-88d9d873-5b92-4346-a046-9eca205f4140.png)Writer: Tyler Tran
 
-![image](https://user-images.githubusercontent.com/87620828/219529176-44f4c937-3ba5-4df8-8d4b-dc0406f2a646.png)
-Writer: Tyler Tran
+![image](https://user-images.githubusercontent.com/87620828/228417638-96375ffb-bcf6-45d8-9757-6067e26613a1.png)Writer: Tyler Tran
+
+![image](https://user-images.githubusercontent.com/87620828/228417681-c2c7a95f-8864-417f-9cde-d8f93ddc40d0.png)Writer: Tyler Tran
 
 ### Hardware 
 This primary goal was to assemble the new parts that came in. At the same time, we researched programs on ways to control the motor and the prototype. Lastly, we did a few tests to understand what needs to be done for hardware for the next sprint. 
