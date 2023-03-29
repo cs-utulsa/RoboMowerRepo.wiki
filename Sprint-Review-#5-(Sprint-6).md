@@ -206,7 +206,7 @@ A 2D Binary Array of a boat drawn on Draw.py
 ![image](https://user-images.githubusercontent.com/87620828/228417681-c2c7a95f-8864-417f-9cde-d8f93ddc40d0.png)Writer: Tyler Tran
 
 ### Hardware 
-This primary goal was to assemble the new parts that came in. At the same time, we researched programs on ways to control the motor and the prototype. Lastly, we did a few tests to understand what needs to be done for hardware for the next sprint. 
+This primary goal was to program the Prototype to move. Given that our main objective was to just get it to move, we had user input to control the prototype by using the keys WASD. Our main goal was to have the prototype move up, left, right, and down while also using all of the omni wheels to complete the correct movement. 
 
 #### Minimum Viable Product (MVP)
 ![image](https://user-images.githubusercontent.com/87620828/219531153-fc42982e-42c2-4ccd-9d3d-a2d56ad325e0.png)
@@ -230,13 +230,13 @@ Finally, the last thing that we did for our Sprint 5 was to test the integration
 ![image](https://user-images.githubusercontent.com/87620828/219527897-659f6bc9-e0a5-4ac9-b03f-2690056bfa23.png)
 
 ## GitHub Update (1/25/2023)
-* Updated the Hardware Folder in main by merging the Motor Folder 
-* Created a documented Sprint Review #4
-* Issued and closed issues that needed to be completed before the end of Sprint 5
-* Created a Milestone for Sprint 5
-* Close issues after finishing the things we wanted to complete by the end of sprint 5
-* Merged Updated Triangulation Folder onto the main (Has Autonomous Algorithm)
- 
+* Updated both Hardware and Back End folders 
+* Created a documented Sprint Review #5
+* Issued and closed issues that needed to be completed before the end of Sprint 6
+* Created a Milestone for Sprint 7
+* Close issues after finishing the things we wanted to complete by the end of sprint 6
+* Uploaded Draw.py, TurtleToGPIO.py, and GPIOToArudino.py to the Back End folder
+
 ## Team Assignments: 
 ### Team Members Sprint #5 Focus:
 * Parker Williams: 
