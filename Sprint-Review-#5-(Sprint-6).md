@@ -185,6 +185,19 @@ Tester: Aidan Schiavone
 
 Tester: Aidan Schiavone
 
+
+<img width="931" alt="image" src="https://user-images.githubusercontent.com/32151546/228988885-2f89b692-1356-4bc8-b555-68b0e470375c.png">
+
+Tester: Parker Williams
+
+<img width="933" alt="Sprint6_PW_Test4" src="https://user-images.githubusercontent.com/32151546/228989073-8c34a868-fcd6-4108-acd1-d4423fd8fb02.png">
+
+Tester: Parker Williams
+
+<img width="932" alt="Sprint6_PW_Test5" src="https://user-images.githubusercontent.com/32151546/228989099-34693bbc-3c81-4a0c-9bd5-20d8876daca0.png">
+
+Tester: Parker Williams
+
 ### Back-End 
 The main goal for the sprint was to work on a new approach for the drawing program to send commands to the prototype. Best solution: Turtle Program. For this sprint, we are able to create a Turtle program that converts a 2D binary array to a Turtle program by creating a snake-like pattern. After that, we created a program that converts the turtle program into the Raspberry Pi commands, where we merged our Draw.py program into a TurtleToGPIO.py program. Finally, we created another program that converts the Raspberry Pi commands that will convert to Arduino commands, functioning our prototype on what it needs to do, when to turn on and off the blades, and when to move left, right, up, or down. For the Draw.py program, we tested the program that uploads a 2D binary array art of a boat to test if the algorithm is working correctly.
 
