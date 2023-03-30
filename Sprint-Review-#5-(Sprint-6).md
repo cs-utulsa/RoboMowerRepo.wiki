@@ -12,21 +12,16 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 ### Hardware: 
 * Computer
 * Raspberry Pi 3
-* 2 DC Motors 
+* 2 DC Motors with Encoder
 * Chassis 
-* 2 Wheels connected to 
-* Front Wheel 
-* Battery Pack for Motors 
-* DC Motor Controller 
+* Battery Pack for Motors Controllers
+* 2 L298N Motor Controller 
 * Battery Pack for Raspberry Pi 
-* Blue Light Pack 
-* DC Motors to Stepping Motor 
-* DC Motor controllers to stepping motor controller 
-* Omni Wheels 
+* 3 Omni Wheels 
 
 ### Software:
 * **Code Editor:** Visual Studio Code, PyCharm
-* **Languages:** Python, C, C# 
+* **Languages:** Python, C, C#, C++
 * **Operating System:** Windows 11, Raspbian 
 
 ## Product Backlog
