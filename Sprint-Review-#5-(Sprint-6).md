@@ -233,6 +233,18 @@ Tester: Ashley Jacobs
 
 Tester: Ashley Jacobs
 
+![image](https://user-images.githubusercontent.com/87620828/228982457-de701221-a28a-4123-ac08-be56229b64ec.png)
+
+Tester: Xingzhou Li
+
+![image](https://user-images.githubusercontent.com/87620828/228982491-a34b4534-8297-4c86-aee9-01f141cddd20.png)
+
+Tester: Xingzhou Li
+
+![image](https://user-images.githubusercontent.com/87620828/228982563-f348586d-f566-464a-b362-b376a0a16811.png)
+
+Tester: Xingzhou Li 
+
 ### Integration
 Finally, the last thing that we did for our Sprint 6 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 7 to be ready for testing.
 
