@@ -218,6 +218,8 @@ Tester: Jeff Luong
 This primary goal was to program the Prototype to move. Given that our main objective was to just get it to move, we had user input to control the prototype by using the keys WASD. Our main goal was to have the prototype move up, left, right, and down while also using all of the omni wheels to complete the correct movement. 
 
 #### Minimum Viable Product (MVP)
+![image](https://user-images.githubusercontent.com/87620828/228982807-6057aed1-89b2-4e90-842a-81b57be82f9c.png)
+
 ![image](https://user-images.githubusercontent.com/87620828/228563446-065b8c71-7290-419a-98fb-05682700645c.png)
 
 #### Test (These were tests that were conducted for Hardware)
