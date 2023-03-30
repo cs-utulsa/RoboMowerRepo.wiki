@@ -201,18 +201,19 @@ A 2D Binary Array of a boat drawn on Draw.py
 #### Test (These were tests that was conducted for the back-end) 
 ![image](https://user-images.githubusercontent.com/87620828/228417574-88d9d873-5b92-4346-a046-9eca205f4140.png)
 
-Writer: Tyler Tran
+Tester: Tyler Tran
 
 ![image](https://user-images.githubusercontent.com/87620828/228417638-96375ffb-bcf6-45d8-9757-6067e26613a1.png)
 
-Writer: Tyler Tran
+Tester: Tyler Tran
 
 ![image](https://user-images.githubusercontent.com/87620828/228417681-c2c7a95f-8864-417f-9cde-d8f93ddc40d0.png)
 
-Writer: Tyler Tran
+Tester: Tyler Tran
 
 ![image](https://user-images.githubusercontent.com/87620828/228710280-4f6f4f9c-1cd1-4bb1-98cd-eb7cfbaaa0a7.png)
 
+Tester: Jeff Luong
 
 ### Hardware 
 This primary goal was to program the Prototype to move. Given that our main objective was to just get it to move, we had user input to control the prototype by using the keys WASD. Our main goal was to have the prototype move up, left, right, and down while also using all of the omni wheels to complete the correct movement. 
@@ -223,20 +224,28 @@ This primary goal was to program the Prototype to move. Given that our main obje
 #### Test (These were tests that were conducted for Hardware)
 ![image](https://user-images.githubusercontent.com/87620828/228418655-a86b5a7e-cbe0-4b36-b5ff-d2c8c2673b3c.png)
 
-Writer: Ashley Jacobs
+Tester: Ashley Jacobs
 
 ![image](https://user-images.githubusercontent.com/87620828/228418671-6fb948c4-31ac-4b75-ac8a-4e7e7f2825f2.png)
 
-Writer: Ashley Jacobs
+Tester: Ashley Jacobs
 
 ![image](https://user-images.githubusercontent.com/87620828/228418686-0b4a7e06-5e7a-4670-ad35-25fb02a7a7d5.png)
 
-Writer: Ashley Jacobs
+Tester: Ashley Jacobs
 
 ### Integration
 Finally, the last thing that we did for our Sprint 6 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 7 to be ready for testing.
 
 #### Test (These were tests that were conducted for Integration)
+
+![image](https://user-images.githubusercontent.com/87620828/228710541-9e26f8d2-3398-4dd0-a45d-738a26b37772.png)
+
+Tester: Jeff Luong
+
+![image](https://user-images.githubusercontent.com/87620828/228710626-5d5d2e63-0582-4b1f-aede-c8e9ad77dabe.png)
+
+Tester: Jeff Luong
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/228576410-a2ea4252-4d4a-46b3-9117-5c8178bebb4a.png)
