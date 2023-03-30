@@ -169,7 +169,7 @@ For the start of sprint 6, given the idea that we had two weeks of WowMe Present
 
 ### Front-End 
 
-In this sprint, given that our website looks user-friendly and was able to navigate, we didn't put as much work as the other group such as the Hardware and the Backend. The only thing we did in this section updated the website a bit more. 
+Given that our previous sprint was heavily focused on the front-end, this sprint kept the its changes minimal. Instead, we looked to fine-tune the functionality of our front-end by focusing on debugging and correctness with our tests. 
 
 #### Minimum Viable Product (MVP) 
 The website is the exact same layout as in the Sprint Review #4. Only a few updates were made and tests were conducted on the website to make sure everything was working correctly.
