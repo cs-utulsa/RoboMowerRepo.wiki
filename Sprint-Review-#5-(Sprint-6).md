@@ -12,16 +12,21 @@ After choosing the pattern, the mower will execute an algorithm to cut the grass
 ### Hardware: 
 * Computer
 * Raspberry Pi 3
-* 3 DC Motors with Encoder
+* 2 DC Motors 
 * Chassis 
-* Battery Pack for Motors Controllers
-* 2 L298N Motor Controller 
+* 2 Wheels connected to 
+* Front Wheel 
+* Battery Pack for Motors 
+* DC Motor Controller 
 * Battery Pack for Raspberry Pi 
-* 3 Omni Wheels 
+* Blue Light Pack 
+* DC Motors to Stepping Motor 
+* DC Motor controllers to stepping motor controller 
+* Omni Wheels 
 
 ### Software:
 * **Code Editor:** Visual Studio Code, PyCharm
-* **Languages:** Python, C, C#, C++
+* **Languages:** Python, C, C# 
 * **Operating System:** Windows 11, Raspbian 
 
 ## Product Backlog
@@ -194,11 +199,20 @@ Algorithm For Draw.py that uses Turtle Library
 A 2D Binary Array of a boat drawn on Draw.py
 
 #### Test (These were tests that was conducted for the back-end) 
-![image](https://user-images.githubusercontent.com/87620828/228417574-88d9d873-5b92-4346-a046-9eca205f4140.png)Writer: Tyler Tran
+![image](https://user-images.githubusercontent.com/87620828/228417574-88d9d873-5b92-4346-a046-9eca205f4140.png)
 
-![image](https://user-images.githubusercontent.com/87620828/228417638-96375ffb-bcf6-45d8-9757-6067e26613a1.png)Writer: Tyler Tran
+Writer: Tyler Tran
 
-![image](https://user-images.githubusercontent.com/87620828/228417681-c2c7a95f-8864-417f-9cde-d8f93ddc40d0.png)Writer: Tyler Tran
+![image](https://user-images.githubusercontent.com/87620828/228417638-96375ffb-bcf6-45d8-9757-6067e26613a1.png)
+
+Writer: Tyler Tran
+
+![image](https://user-images.githubusercontent.com/87620828/228417681-c2c7a95f-8864-417f-9cde-d8f93ddc40d0.png)
+
+Writer: Tyler Tran
+
+![image](https://user-images.githubusercontent.com/87620828/228710280-4f6f4f9c-1cd1-4bb1-98cd-eb7cfbaaa0a7.png)
+
 
 ### Hardware 
 This primary goal was to program the Prototype to move. Given that our main objective was to just get it to move, we had user input to control the prototype by using the keys WASD. Our main goal was to have the prototype move up, left, right, and down while also using all of the omni wheels to complete the correct movement. 
@@ -220,7 +234,7 @@ Writer: Ashley Jacobs
 Writer: Ashley Jacobs
 
 ### Integration
-Finally, the last thing that we did for our Sprint 5 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 6 to be ready for testing.
+Finally, the last thing that we did for our Sprint 6 was to test the integration part of seeing that the program working together. We tested it to see if it works properly and understand the things that we need to fix for Sprint 7 to be ready for testing.
 
 #### Test (These were tests that were conducted for Integration)
 
