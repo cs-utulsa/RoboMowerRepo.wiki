@@ -177,14 +177,13 @@ The website is the exact same layout as in the Sprint Review #4. Only a few upda
 ![image](https://user-images.githubusercontent.com/87620828/219532188-02a00f22-3906-4758-a7d5-4ecae192c0f3.png)
 
 #### Test (These were test that was conducted front-end) 
-![image](https://user-images.githubusercontent.com/87620828/219531988-01e3834a-e933-43eb-91d8-c448f33255cc.png)
-Writer: Parker Williams
+![image](https://user-images.githubusercontent.com/87620828/228713424-51c1ff45-f727-4830-aa4d-210000874871.png)
 
-![image](https://user-images.githubusercontent.com/87620828/219532011-e6d31911-9f43-49a5-9c76-ad8fbbaea252.png)
-Writer: Parker Williams
+Tester: Aidan Schiavone
 
-![image](https://user-images.githubusercontent.com/87620828/219532058-bd1f8557-927b-44fb-bc13-6dc49a25526d.png)
-Writer: Tyler Tran
+![image](https://user-images.githubusercontent.com/87620828/228713508-50f9cd54-e50e-4b48-a124-8f6e4a7a158f.png)
+
+Tester: Aidan Schiavone
 
 ### Back-End 
 The main goal for the sprint was to work on a new approach for the drawing program to send commands to the prototype. Best solution: Turtle Program. For this sprint, we are able to create a Turtle program that converts a 2D binary array to a Turtle program by creating a snake-like pattern. After that, we created a program that converts the turtle program into the Raspberry Pi commands, where we merged our Draw.py program into a TurtleToGPIO.py program. Finally, we created another program that converts the Raspberry Pi commands that will convert to Arduino commands, functioning our prototype on what it needs to do, when to turn on and off the blades, and when to move left, right, up, or down. For the Draw.py program, we tested the program that uploads a 2D binary array art of a boat to test if the algorithm is working correctly.
@@ -246,6 +245,10 @@ Tester: Jeff Luong
 ![image](https://user-images.githubusercontent.com/87620828/228710626-5d5d2e63-0582-4b1f-aede-c8e9ad77dabe.png)
 
 Tester: Jeff Luong
+
+![image](https://user-images.githubusercontent.com/87620828/228713349-01e0aed7-ab20-48dc-9b88-c5d3f41ee107.png)
+
+Tester: Aidan Schiavone
 
 ### Burndown Chart 
 ![image](https://user-images.githubusercontent.com/87620828/228576410-a2ea4252-4d4a-46b3-9117-5c8178bebb4a.png)
